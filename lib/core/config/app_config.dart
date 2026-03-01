@@ -13,6 +13,8 @@ class AppConfig {
 
   static const String _envApiBaseUrl = String.fromEnvironment('API_BASE_URL');
   static const bool _useLocalhost = bool.fromEnvironment(
+    'USE_LOCALHOST',
+    defaultValue: false,
 
   /// Base URL of the local Go backend (port 8000).
   /// Dynamically selects:
