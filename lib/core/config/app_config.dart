@@ -15,6 +15,7 @@ class AppConfig {
   static const bool _useLocalhost = bool.fromEnvironment(
     'USE_LOCALHOST',
     defaultValue: false,
+  );
 
   /// Base URL of the local Go backend (port 8000).
   /// Dynamically selects:
