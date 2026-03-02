@@ -18,3 +18,5 @@ class DateFormatters {
   ];
 
   /// Returns a UTC date truncated to midnight (00:00:00).
+  static DateTime startOfUtcDay(DateTime date) {
+    final utc = date.toUtc();
