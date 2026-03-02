@@ -16,3 +16,5 @@ class DateFormatters {
     'Nov',
     'Dec',
   ];
+
+  /// Returns a UTC date truncated to midnight (00:00:00).
