@@ -13,3 +13,5 @@ class DateFormatters {
     'Aug',
     'Sep',
     'Oct',
+    'Nov',
+    'Dec',
