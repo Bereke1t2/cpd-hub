@@ -8,3 +8,5 @@ class DateFormatters {
     'Mar',
     'Apr',
     'May',
+    'Jun',
+    'Jul',
