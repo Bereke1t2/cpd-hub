@@ -33,3 +33,4 @@ class DateFormatters {
   }
 
   /// Parses an ISO day key (`YYYY-MM-DD`) into a UTC [DateTime], or `null` if invalid.
+  static DateTime? parseIsoDayKey(String raw) {
