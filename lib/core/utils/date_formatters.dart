@@ -34,3 +34,5 @@ class DateFormatters {
 
   /// Parses an ISO day key (`YYYY-MM-DD`) into a UTC [DateTime], or `null` if invalid.
   static DateTime? parseIsoDayKey(String raw) {
+    final match = RegExp(r'^(\d{4})-(\d{2})-(\d{2})$').firstMatch(raw.trim());
+    if (match == null) return null;
