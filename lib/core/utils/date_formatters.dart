@@ -31,3 +31,5 @@ class DateFormatters {
     final day = utc.day.toString().padLeft(2, '0');
     return '$year-$month-$day';
   }
+
+  /// Parses an ISO day key (`YYYY-MM-DD`) into a UTC [DateTime], or `null` if invalid.
