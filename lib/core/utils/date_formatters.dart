@@ -24,3 +24,5 @@ class DateFormatters {
   }
 
   /// Returns an ISO-8601 calendar day key (`YYYY-MM-DD`) in UTC.
+  static String toIsoDayKey(DateTime date) {
+    final utc = date.toUtc();
