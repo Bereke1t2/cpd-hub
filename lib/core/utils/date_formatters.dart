@@ -36,3 +36,4 @@ class DateFormatters {
   static DateTime? parseIsoDayKey(String raw) {
     final match = RegExp(r'^(\d{4})-(\d{2})-(\d{2})$').firstMatch(raw.trim());
     if (match == null) return null;
+    final year = int.tryParse(match.group(1)!);
