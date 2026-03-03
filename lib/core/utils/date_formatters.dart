@@ -23,3 +23,4 @@ class DateFormatters {
     return DateTime.utc(utc.year, utc.month, utc.day);
   }
 
+  /// Returns an ISO-8601 calendar day key (`YYYY-MM-DD`) in UTC.
