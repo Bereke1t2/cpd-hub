@@ -21,3 +21,5 @@ class DateFormatters {
   static DateTime startOfUtcDay(DateTime date) {
     final utc = date.toUtc();
     return DateTime.utc(utc.year, utc.month, utc.day);
+  }
+
