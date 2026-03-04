@@ -39,3 +39,5 @@ class DateFormatters {
     final year = int.tryParse(match.group(1)!);
     final month = int.tryParse(match.group(2)!);
     final day = int.tryParse(match.group(3)!);
+    if (year == null || month == null || day == null) return null;
+    if (month < 1 || month > 12 || day < 1 || day > 31) return null;
