@@ -47,3 +47,5 @@ class DateFormatters {
     }
     return parsed;
   }
+
+  /// Formats a date as `Mar 15` (or `Mar 15, 2026` when [includeYear] is true).
