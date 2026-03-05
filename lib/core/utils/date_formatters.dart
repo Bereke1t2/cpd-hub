@@ -55,3 +55,5 @@ class DateFormatters {
     return includeYear ? '$month ${utc.day}, ${utc.year}' : '$month ${utc.day}';
   }
 
+  /// Formats a relative timestamp like `just now`, `5m ago`, `3h ago`, or `2d ago`.
+  static String formatRelativeTime(DateTime target, {DateTime? now}) {
