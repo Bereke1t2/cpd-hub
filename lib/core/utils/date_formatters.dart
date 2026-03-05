@@ -45,3 +45,5 @@ class DateFormatters {
     if (parsed.year != year || parsed.month != month || parsed.day != day) {
       return null;
     }
+    return parsed;
+  }
