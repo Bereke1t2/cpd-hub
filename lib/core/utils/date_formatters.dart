@@ -50,3 +50,5 @@ class DateFormatters {
 
   /// Formats a date as `Mar 15` (or `Mar 15, 2026` when [includeYear] is true).
   static String formatShortDate(DateTime date, {bool includeYear = false}) {
+    final utc = date.toUtc();
+    final month = _monthNames[utc.month - 1];
