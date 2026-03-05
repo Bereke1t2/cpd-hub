@@ -44,3 +44,4 @@ class DateFormatters {
     final parsed = DateTime.utc(year, month, day);
     if (parsed.year != year || parsed.month != month || parsed.day != day) {
       return null;
+    }
