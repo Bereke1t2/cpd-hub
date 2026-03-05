@@ -58,3 +58,5 @@ class DateFormatters {
   /// Formats a relative timestamp like `just now`, `5m ago`, `3h ago`, or `2d ago`.
   static String formatRelativeTime(DateTime target, {DateTime? now}) {
     final reference = (now ?? DateTime.now()).toUtc();
+    final utcTarget = target.toUtc();
+    final diff = reference.difference(utcTarget);
