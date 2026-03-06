@@ -78,3 +78,4 @@ class DateFormatters {
     final safe = duration.isNegative ? Duration.zero : duration;
     final days = safe.inDays;
     final hours = safe.inHours.remainder(24);
+    final minutes = safe.inMinutes.remainder(60);
