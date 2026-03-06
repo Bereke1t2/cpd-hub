@@ -73,3 +73,4 @@ class DateFormatters {
     return '${diff.inDays ~/ 365}y ago';
   }
 
+  /// Formats a duration concisely (e.g. `2d 4h`, `1h 30m`, `45s`).
