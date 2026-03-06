@@ -63,3 +63,5 @@ class DateFormatters {
 
     if (diff.isNegative) {
       return 'in ${formatCompactDuration(diff.abs())}';
+    }
+    if (diff.inSeconds < 45) return 'just now';
