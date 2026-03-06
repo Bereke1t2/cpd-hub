@@ -76,3 +76,5 @@ class DateFormatters {
   /// Formats a duration concisely (e.g. `2d 4h`, `1h 30m`, `45s`).
   static String formatCompactDuration(Duration duration) {
     final safe = duration.isNegative ? Duration.zero : duration;
+    final days = safe.inDays;
+    final hours = safe.inHours.remainder(24);
