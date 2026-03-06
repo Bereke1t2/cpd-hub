@@ -71,3 +71,5 @@ class DateFormatters {
     if (diff.inDays < 30) return '${diff.inDays ~/ 7}w ago';
     if (diff.inDays < 365) return '${diff.inDays ~/ 30}mo ago';
     return '${diff.inDays ~/ 365}y ago';
+  }
+
