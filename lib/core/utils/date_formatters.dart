@@ -61,3 +61,5 @@ class DateFormatters {
     final utcTarget = target.toUtc();
     final diff = reference.difference(utcTarget);
 
+    if (diff.isNegative) {
+      return 'in ${formatCompactDuration(diff.abs())}';
