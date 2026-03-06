@@ -65,3 +65,4 @@ class DateFormatters {
       return 'in ${formatCompactDuration(diff.abs())}';
     }
     if (diff.inSeconds < 45) return 'just now';
+    if (diff.inMinutes < 60) return '${diff.inMinutes}m ago';
