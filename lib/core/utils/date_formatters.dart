@@ -79,3 +79,5 @@ class DateFormatters {
     final days = safe.inDays;
     final hours = safe.inHours.remainder(24);
     final minutes = safe.inMinutes.remainder(60);
+    final seconds = safe.inSeconds.remainder(60);
+
