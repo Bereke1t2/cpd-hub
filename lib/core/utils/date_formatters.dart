@@ -92,3 +92,5 @@ class DateFormatters {
     }
     return '${seconds}s';
   }
+
+  /// Formats a contest countdown clock (`HH:MM:SS` or `Dd HH:MM:SS`).
