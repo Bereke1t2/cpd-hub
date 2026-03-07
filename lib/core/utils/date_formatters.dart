@@ -86,3 +86,4 @@ class DateFormatters {
     }
     if (hours > 0) {
       return minutes > 0 ? '${hours}h ${minutes}m' : '${hours}h';
+    }
