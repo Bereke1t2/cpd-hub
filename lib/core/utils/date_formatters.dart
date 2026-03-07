@@ -97,3 +97,4 @@ class DateFormatters {
   static String formatCountdown(Duration remaining) {
     if (remaining <= Duration.zero) return '00:00:00';
     final days = remaining.inDays;
+    final hours = remaining.inHours.remainder(24).toString().padLeft(2, '0');
