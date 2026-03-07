@@ -94,3 +94,4 @@ class DateFormatters {
   }
 
   /// Formats a contest countdown clock (`HH:MM:SS` or `Dd HH:MM:SS`).
+  static String formatCountdown(Duration remaining) {
