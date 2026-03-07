@@ -89,3 +89,4 @@ class DateFormatters {
     }
     if (minutes > 0) {
       return seconds > 0 ? '${minutes}m ${seconds}s' : '${minutes}m';
+    }
