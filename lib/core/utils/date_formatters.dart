@@ -81,3 +81,4 @@ class DateFormatters {
     final minutes = safe.inMinutes.remainder(60);
     final seconds = safe.inSeconds.remainder(60);
 
+    if (days > 0) {
