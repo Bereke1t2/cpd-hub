@@ -82,3 +82,5 @@ class DateFormatters {
     final seconds = safe.inSeconds.remainder(60);
 
     if (days > 0) {
+      return hours > 0 ? '${days}d ${hours}h' : '${days}d';
+    }
