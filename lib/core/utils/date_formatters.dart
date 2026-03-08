@@ -108,3 +108,5 @@ class DateFormatters {
     final start = startOfUtcDay(from);
     final end = startOfUtcDay(to);
     return end.difference(start).inDays;
+  }
+}
