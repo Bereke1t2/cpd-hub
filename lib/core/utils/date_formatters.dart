@@ -98,3 +98,5 @@ class DateFormatters {
     if (remaining <= Duration.zero) return '00:00:00';
     final days = remaining.inDays;
     final hours = remaining.inHours.remainder(24).toString().padLeft(2, '0');
+    final minutes = remaining.inMinutes.remainder(60).toString().padLeft(2, '0');
+    final seconds = remaining.inSeconds.remainder(60).toString().padLeft(2, '0');
