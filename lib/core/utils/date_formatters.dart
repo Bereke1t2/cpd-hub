@@ -103,3 +103,5 @@ class DateFormatters {
     return days > 0 ? '${days}d $hours:$minutes:$seconds' : '$hours:$minutes:$seconds';
   }
 
+  /// Returns whole UTC calendar days between [from] and [to] (`to - from`).
+  static int daysBetweenUtc(DateTime from, DateTime to) {
