@@ -106,3 +106,5 @@ class DateFormatters {
   /// Returns whole UTC calendar days between [from] and [to] (`to - from`).
   static int daysBetweenUtc(DateTime from, DateTime to) {
     final start = startOfUtcDay(from);
+    final end = startOfUtcDay(to);
+    return end.difference(start).inDays;
