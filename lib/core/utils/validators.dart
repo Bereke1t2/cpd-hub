@@ -7,3 +7,5 @@ class Validators {
   );
 
   static final RegExp _usernamePattern = RegExp(r'^[A-Za-z0-9_.\-]{3,32}$');
+  static final RegExp _contestIdPattern = RegExp(r'^[a-z0-9]+(?:-[a-z0-9]+)*$');
+
