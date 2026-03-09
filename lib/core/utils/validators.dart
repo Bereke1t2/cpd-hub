@@ -9,3 +9,5 @@ class Validators {
   static final RegExp _usernamePattern = RegExp(r'^[A-Za-z0-9_.\-]{3,32}$');
   static final RegExp _contestIdPattern = RegExp(r'^[a-z0-9]+(?:-[a-z0-9]+)*$');
 
+  /// Returns `true` when [value] is a syntactically valid email address.
+  static bool isValidEmail(String value) {
