@@ -14,3 +14,4 @@ class Validators {
     final trimmed = value.trim();
     return trimmed.isNotEmpty && _emailPattern.hasMatch(trimmed);
   }
+
