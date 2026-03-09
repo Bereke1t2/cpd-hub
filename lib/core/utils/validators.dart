@@ -12,3 +12,5 @@ class Validators {
   /// Returns `true` when [value] is a syntactically valid email address.
   static bool isValidEmail(String value) {
     final trimmed = value.trim();
+    return trimmed.isNotEmpty && _emailPattern.hasMatch(trimmed);
+  }
