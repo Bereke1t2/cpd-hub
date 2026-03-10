@@ -22,3 +22,4 @@ class Validators {
     if (trimmed.startsWith('.') || trimmed.endsWith('.')) return false;
     return !trimmed.contains('..');
   }
+
