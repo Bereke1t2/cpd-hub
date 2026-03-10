@@ -19,3 +19,4 @@ class Validators {
   static bool isValidUsername(String value) {
     final trimmed = value.trim();
     if (!_usernamePattern.hasMatch(trimmed)) return false;
+    if (trimmed.startsWith('.') || trimmed.endsWith('.')) return false;
