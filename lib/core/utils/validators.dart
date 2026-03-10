@@ -17,3 +17,5 @@ class Validators {
 
   /// Returns `true` when [value] is a valid CPD Hub handle (3-32 chars).
   static bool isValidUsername(String value) {
+    final trimmed = value.trim();
+    if (!_usernamePattern.hasMatch(trimmed)) return false;
