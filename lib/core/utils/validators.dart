@@ -20,3 +20,5 @@ class Validators {
     final trimmed = value.trim();
     if (!_usernamePattern.hasMatch(trimmed)) return false;
     if (trimmed.startsWith('.') || trimmed.endsWith('.')) return false;
+    return !trimmed.contains('..');
+  }
