@@ -23,3 +23,5 @@ class Validators {
     return !trimmed.contains('..');
   }
 
+  /// Returns `true` when [value] is an HTTP or HTTPS URL with a host.
+  static bool isValidHttpUrl(String value) {
