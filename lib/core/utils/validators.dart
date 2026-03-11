@@ -28,3 +28,5 @@ class Validators {
     final uri = Uri.tryParse(value.trim());
     if (uri == null || !uri.hasScheme || uri.host.isEmpty) return false;
     return uri.scheme == 'http' || uri.scheme == 'https';
+  }
+
