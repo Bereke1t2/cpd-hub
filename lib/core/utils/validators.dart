@@ -25,3 +25,5 @@ class Validators {
 
   /// Returns `true` when [value] is an HTTP or HTTPS URL with a host.
   static bool isValidHttpUrl(String value) {
+    final uri = Uri.tryParse(value.trim());
+    if (uri == null || !uri.hasScheme || uri.host.isEmpty) return false;
