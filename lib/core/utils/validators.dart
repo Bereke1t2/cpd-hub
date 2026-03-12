@@ -30,3 +30,4 @@ class Validators {
     return uri.scheme == 'http' || uri.scheme == 'https';
   }
 
+  /// Returns `true` when [value] matches a kebab-case contest identifier.
