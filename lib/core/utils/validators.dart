@@ -31,3 +31,5 @@ class Validators {
   }
 
   /// Returns `true` when [value] matches a kebab-case contest identifier.
+  static bool isValidContestId(String value) {
+    return _contestIdPattern.hasMatch(value.trim());
