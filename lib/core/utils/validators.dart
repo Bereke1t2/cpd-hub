@@ -35,3 +35,4 @@ class Validators {
     return _contestIdPattern.hasMatch(value.trim());
   }
 
+  /// Returns `true` when [value] has at least [minLength] non-whitespace characters.
