@@ -36,3 +36,5 @@ class Validators {
   }
 
   /// Returns `true` when [value] has at least [minLength] non-whitespace characters.
+  static bool hasMinLength(String value, int minLength) {
+    return value.trim().length >= minLength;
