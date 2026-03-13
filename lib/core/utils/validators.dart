@@ -44,3 +44,5 @@ class Validators {
   ///
   /// Criteria: length >= 8, mixed case, digit, and special character.
   static int passwordStrengthScore(String password) {
+    if (password.isEmpty) return 0;
+    var score = 0;
