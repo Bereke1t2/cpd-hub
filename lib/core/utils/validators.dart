@@ -39,3 +39,5 @@ class Validators {
   static bool hasMinLength(String value, int minLength) {
     return value.trim().length >= minLength;
   }
+
+  /// Evaluates password strength on a 0..4 scale.
