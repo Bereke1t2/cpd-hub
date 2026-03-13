@@ -43,3 +43,4 @@ class Validators {
   /// Evaluates password strength on a 0..4 scale.
   ///
   /// Criteria: length >= 8, mixed case, digit, and special character.
+  static int passwordStrengthScore(String password) {
