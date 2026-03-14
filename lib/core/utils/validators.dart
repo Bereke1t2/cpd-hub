@@ -56,3 +56,4 @@ class Validators {
   }
 
   /// Returns a human-readable strength label for a password score.
+  static String passwordStrengthLabel(String password) {
