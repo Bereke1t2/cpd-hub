@@ -46,3 +46,5 @@ class Validators {
   static int passwordStrengthScore(String password) {
     if (password.isEmpty) return 0;
     var score = 0;
+    if (password.length >= 8) score++;
+    if (RegExp(r'[a-z]').hasMatch(password) && RegExp(r'[A-Z]').hasMatch(password)) {
