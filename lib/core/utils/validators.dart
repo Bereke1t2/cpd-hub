@@ -60,3 +60,5 @@ class Validators {
     final score = passwordStrengthScore(password);
     switch (score) {
       case 0:
+      case 1:
+        return 'Weak';
