@@ -51,3 +51,4 @@ class Validators {
       score++;
     }
     if (RegExp(r'\d').hasMatch(password)) score++;
+    if (RegExp(r'[^A-Za-z0-9]').hasMatch(password)) score++;
