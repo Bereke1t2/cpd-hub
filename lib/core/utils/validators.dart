@@ -54,3 +54,5 @@ class Validators {
     if (RegExp(r'[^A-Za-z0-9]').hasMatch(password)) score++;
     return score;
   }
+
+  /// Returns a human-readable strength label for a password score.
