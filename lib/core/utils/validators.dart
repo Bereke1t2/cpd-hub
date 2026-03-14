@@ -48,3 +48,4 @@ class Validators {
     var score = 0;
     if (password.length >= 8) score++;
     if (RegExp(r'[a-z]').hasMatch(password) && RegExp(r'[A-Z]').hasMatch(password)) {
+      score++;
