@@ -59,3 +59,4 @@ class Validators {
   static String passwordStrengthLabel(String password) {
     final score = passwordStrengthScore(password);
     switch (score) {
+      case 0:
