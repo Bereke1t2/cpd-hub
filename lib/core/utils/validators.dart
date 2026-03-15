@@ -86,3 +86,5 @@ class Validators {
     if (text.length < 3) return 'Username must be at least 3 characters.';
     if (text.length > 32) return 'Username must be 32 characters or fewer.';
     if (!isValidUsername(text)) {
+      return 'Use letters, numbers, underscores, hyphens, or single dots.';
+    }
