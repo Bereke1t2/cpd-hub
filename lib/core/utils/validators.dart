@@ -65,3 +65,5 @@ class Validators {
       case 2:
         return 'Fair';
       case 3:
+        return 'Strong';
+      default:
