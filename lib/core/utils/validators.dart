@@ -75,3 +75,4 @@ class Validators {
   static String? validateEmail(String? value) {
     final text = value?.trim() ?? '';
     if (text.isEmpty) return 'Email is required.';
+    if (!isValidEmail(text)) return 'Enter a valid email address.';
