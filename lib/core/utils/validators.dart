@@ -88,3 +88,4 @@ class Validators {
     if (!isValidUsername(text)) {
       return 'Use letters, numbers, underscores, hyphens, or single dots.';
     }
+    return null;
