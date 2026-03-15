@@ -67,3 +67,4 @@ class Validators {
       case 3:
         return 'Strong';
       default:
+        return 'Very strong';
