@@ -80,3 +80,4 @@ class Validators {
   }
 
   /// Validates a username field and returns an error message or `null`.
+  static String? validateUsername(String? value) {
