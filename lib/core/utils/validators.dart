@@ -76,3 +76,5 @@ class Validators {
     final text = value?.trim() ?? '';
     if (text.isEmpty) return 'Email is required.';
     if (!isValidEmail(text)) return 'Enter a valid email address.';
+    return null;
+  }
