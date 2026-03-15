@@ -68,3 +68,5 @@ class Validators {
         return 'Strong';
       default:
         return 'Very strong';
+    }
+  }
