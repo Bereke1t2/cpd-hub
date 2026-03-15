@@ -78,3 +78,5 @@ class Validators {
     if (!isValidEmail(text)) return 'Enter a valid email address.';
     return null;
   }
+
+  /// Validates a username field and returns an error message or `null`.
