@@ -70,3 +70,5 @@ class Validators {
         return 'Very strong';
     }
   }
+
+  /// Validates an email field and returns an error message or `null`.
