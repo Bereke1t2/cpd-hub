@@ -83,3 +83,4 @@ class Validators {
   static String? validateUsername(String? value) {
     final text = value?.trim() ?? '';
     if (text.isEmpty) return 'Username is required.';
+    if (text.length < 3) return 'Username must be at least 3 characters.';
