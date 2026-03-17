@@ -89,3 +89,5 @@ class Validators {
       return 'Use letters, numbers, underscores, hyphens, or single dots.';
     }
     return null;
+  }
+
