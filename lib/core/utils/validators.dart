@@ -94,3 +94,5 @@ class Validators {
   /// Validates a password field and returns an error message or `null`.
   static String? validatePassword(String? value, {int minLength = 8}) {
     final text = value ?? '';
+    if (text.isEmpty) return 'Password is required.';
+    if (text.length < minLength) {
