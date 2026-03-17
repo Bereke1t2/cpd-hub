@@ -91,3 +91,5 @@ class Validators {
     return null;
   }
 
+  /// Validates a password field and returns an error message or `null`.
+  static String? validatePassword(String? value, {int minLength = 8}) {
