@@ -96,3 +96,4 @@ class Validators {
     final text = value ?? '';
     if (text.isEmpty) return 'Password is required.';
     if (text.length < minLength) {
+      return 'Password must be at least $minLength characters.';
