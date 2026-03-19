@@ -102,3 +102,5 @@ class Validators {
   }
 
   /// Validates that a required text field is not empty after trimming.
+  static String? validateRequired(String? value, {String fieldName = 'Field'}) {
+    if (value == null || value.trim().isEmpty) {
