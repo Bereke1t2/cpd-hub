@@ -99,3 +99,5 @@ class Validators {
       return 'Password must be at least $minLength characters.';
     }
     return null;
+  }
+
