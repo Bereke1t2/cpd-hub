@@ -101,3 +101,4 @@ class Validators {
     return null;
   }
 
+  /// Validates that a required text field is not empty after trimming.
