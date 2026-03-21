@@ -9,3 +9,4 @@ enum RatingTier {
   master('Master', 2100),
   internationalMaster('International Master', 2300),
   grandmaster('Grandmaster', 2400),
+  internationalGrandmaster('International Grandmaster', 2600),
