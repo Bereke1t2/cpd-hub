@@ -6,3 +6,4 @@ enum RatingTier {
   specialist('Specialist', 1400),
   expert('Expert', 1600),
   candidateMaster('Candidate Master', 1900),
+  master('Master', 2100),
