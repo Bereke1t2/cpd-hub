@@ -10,3 +10,5 @@ enum RatingTier {
   internationalMaster('International Master', 2300),
   grandmaster('Grandmaster', 2400),
   internationalGrandmaster('International Grandmaster', 2600),
+  legendaryGrandmaster('Legendary Grandmaster', 3000);
+
