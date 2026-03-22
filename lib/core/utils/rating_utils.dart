@@ -22,3 +22,4 @@ enum RatingTier {
 class RatingSummary {
   const RatingSummary({
     required this.count,
+    required this.current,
