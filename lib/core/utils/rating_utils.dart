@@ -31,3 +31,5 @@ class RatingSummary {
 
   final int count;
   final int current;
+  final int peak;
+  final int lowest;
