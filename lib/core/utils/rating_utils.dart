@@ -27,3 +27,4 @@ class RatingSummary {
     required this.lowest,
     required this.average,
     required this.totalDelta,
+  });
