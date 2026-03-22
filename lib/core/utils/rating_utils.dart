@@ -23,3 +23,5 @@ class RatingSummary {
   const RatingSummary({
     required this.count,
     required this.current,
+    required this.peak,
+    required this.lowest,
