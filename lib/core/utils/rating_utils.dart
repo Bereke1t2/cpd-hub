@@ -12,3 +12,5 @@ enum RatingTier {
   internationalGrandmaster('International Grandmaster', 2600),
   legendaryGrandmaster('Legendary Grandmaster', 3000);
 
+  const RatingTier(this.label, this.minRating);
+
