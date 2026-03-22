@@ -30,3 +30,4 @@ class RatingSummary {
   });
 
   final int count;
+  final int current;
