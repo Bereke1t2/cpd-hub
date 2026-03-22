@@ -19,3 +19,4 @@ enum RatingTier {
 }
 
 /// Summary statistics over a series of contest ratings.
+class RatingSummary {
