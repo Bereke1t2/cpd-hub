@@ -15,3 +15,5 @@ enum RatingTier {
   const RatingTier(this.label, this.minRating);
 
   final String label;
+  final int minRating;
+}
