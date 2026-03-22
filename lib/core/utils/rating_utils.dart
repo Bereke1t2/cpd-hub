@@ -20,3 +20,5 @@ enum RatingTier {
 
 /// Summary statistics over a series of contest ratings.
 class RatingSummary {
+  const RatingSummary({
+    required this.count,
