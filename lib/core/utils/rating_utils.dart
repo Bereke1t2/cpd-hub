@@ -17,3 +17,5 @@ enum RatingTier {
   final String label;
   final int minRating;
 }
+
+/// Summary statistics over a series of contest ratings.
