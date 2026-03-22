@@ -28,3 +28,5 @@ class RatingSummary {
     required this.average,
     required this.totalDelta,
   });
+
+  final int count;
