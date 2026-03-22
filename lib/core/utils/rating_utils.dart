@@ -25,3 +25,5 @@ class RatingSummary {
     required this.current,
     required this.peak,
     required this.lowest,
+    required this.average,
+    required this.totalDelta,
