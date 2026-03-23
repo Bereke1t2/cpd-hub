@@ -47,3 +47,5 @@ class RatingUtils {
     if (rating < 1200) return RatingTier.newbie;
     if (rating < 1400) return RatingTier.pupil;
     if (rating < 1600) return RatingTier.specialist;
+    if (rating < 1900) return RatingTier.expert;
+    if (rating < 2100) return RatingTier.candidateMaster;
