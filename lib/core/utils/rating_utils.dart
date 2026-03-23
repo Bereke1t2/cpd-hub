@@ -41,3 +41,5 @@ class RatingSummary {
 class RatingUtils {
   RatingUtils._();
 
+  /// Returns the competitive programming tier for [rating].
+  static RatingTier tierForRating(int rating) {
