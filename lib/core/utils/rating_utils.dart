@@ -39,3 +39,5 @@ class RatingSummary {
 
 /// Helper methods for interpreting and formatting contest ratings.
 class RatingUtils {
+  RatingUtils._();
+
