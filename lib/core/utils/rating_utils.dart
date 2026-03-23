@@ -36,3 +36,5 @@ class RatingSummary {
   final double average;
   final int totalDelta;
 }
+
+/// Helper methods for interpreting and formatting contest ratings.
