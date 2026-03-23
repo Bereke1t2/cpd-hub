@@ -33,3 +33,5 @@ class RatingSummary {
   final int current;
   final int peak;
   final int lowest;
+  final double average;
+  final int totalDelta;
