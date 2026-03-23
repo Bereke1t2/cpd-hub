@@ -43,3 +43,4 @@ class RatingUtils {
 
   /// Returns the competitive programming tier for [rating].
   static RatingTier tierForRating(int rating) {
+    if (rating <= 0) return RatingTier.unrated;
