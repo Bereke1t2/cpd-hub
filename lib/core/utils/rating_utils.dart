@@ -35,3 +35,4 @@ class RatingSummary {
   final int lowest;
   final double average;
   final int totalDelta;
+}
