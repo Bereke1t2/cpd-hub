@@ -46,3 +46,4 @@ class RatingUtils {
     if (rating <= 0) return RatingTier.unrated;
     if (rating < 1200) return RatingTier.newbie;
     if (rating < 1400) return RatingTier.pupil;
+    if (rating < 1600) return RatingTier.specialist;
