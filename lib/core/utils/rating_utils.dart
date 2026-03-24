@@ -55,3 +55,5 @@ class RatingUtils {
     if (rating < 3000) return RatingTier.internationalGrandmaster;
     return RatingTier.legendaryGrandmaster;
   }
+
+  /// Formats a rating change with an explicit sign (`+42`, `-15`, `0`).
