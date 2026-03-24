@@ -62,3 +62,5 @@ class RatingUtils {
     return delta.toString();
   }
 
+  /// Computes progress (0.0..1.0) toward the next rating tier boundary.
+  static double progressToNextTier(int rating) {
