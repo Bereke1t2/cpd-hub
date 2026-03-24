@@ -60,3 +60,5 @@ class RatingUtils {
   static String formatDelta(int delta) {
     if (delta > 0) return '+$delta';
     return delta.toString();
+  }
+
