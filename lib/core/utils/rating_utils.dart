@@ -54,3 +54,4 @@ class RatingUtils {
     if (rating < 2600) return RatingTier.grandmaster;
     if (rating < 3000) return RatingTier.internationalGrandmaster;
     return RatingTier.legendaryGrandmaster;
+  }
