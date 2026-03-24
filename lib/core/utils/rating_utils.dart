@@ -70,3 +70,5 @@ class RatingUtils {
 
     final values = RatingTier.values;
     final nextTier = values[tier.index + 1];
+    final span = nextTier.minRating - tier.minRating;
+    if (span <= 0) return 1.0;
