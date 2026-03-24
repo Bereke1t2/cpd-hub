@@ -59,3 +59,4 @@ class RatingUtils {
   /// Formats a rating change with an explicit sign (`+42`, `-15`, `0`).
   static String formatDelta(int delta) {
     if (delta > 0) return '+$delta';
+    return delta.toString();
