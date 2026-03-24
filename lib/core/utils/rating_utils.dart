@@ -67,3 +67,4 @@ class RatingUtils {
     final tier = tierForRating(rating);
     if (tier == RatingTier.unrated) return 0.0;
     if (tier == RatingTier.legendaryGrandmaster) return 1.0;
+
