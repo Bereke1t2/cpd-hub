@@ -65,3 +65,5 @@ class RatingUtils {
   /// Computes progress (0.0..1.0) toward the next rating tier boundary.
   static double progressToNextTier(int rating) {
     final tier = tierForRating(rating);
+    if (tier == RatingTier.unrated) return 0.0;
+    if (tier == RatingTier.legendaryGrandmaster) return 1.0;
