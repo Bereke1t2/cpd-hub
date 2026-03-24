@@ -49,3 +49,5 @@ class RatingUtils {
     if (rating < 1600) return RatingTier.specialist;
     if (rating < 1900) return RatingTier.expert;
     if (rating < 2100) return RatingTier.candidateMaster;
+    if (rating < 2300) return RatingTier.master;
+    if (rating < 2400) return RatingTier.internationalMaster;
