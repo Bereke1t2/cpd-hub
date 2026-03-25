@@ -73,3 +73,5 @@ class RatingUtils {
     final span = nextTier.minRating - tier.minRating;
     if (span <= 0) return 1.0;
     final progress = (rating - tier.minRating) / span;
+    return progress.clamp(0.0, 1.0);
+  }
