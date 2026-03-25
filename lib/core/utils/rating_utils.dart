@@ -76,3 +76,5 @@ class RatingUtils {
     return progress.clamp(0.0, 1.0);
   }
 
+  /// Computes aggregate statistics across an ordered list of ratings.
+  static RatingSummary? summarize(List<int> ratings) {
