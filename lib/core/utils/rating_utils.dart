@@ -80,3 +80,4 @@ class RatingUtils {
   static RatingSummary? summarize(List<int> ratings) {
     if (ratings.isEmpty) return null;
     var peak = ratings.first;
+    var lowest = ratings.first;
