@@ -78,3 +78,5 @@ class RatingUtils {
 
   /// Computes aggregate statistics across an ordered list of ratings.
   static RatingSummary? summarize(List<int> ratings) {
+    if (ratings.isEmpty) return null;
+    var peak = ratings.first;
