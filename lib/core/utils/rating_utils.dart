@@ -81,3 +81,5 @@ class RatingUtils {
     if (ratings.isEmpty) return null;
     var peak = ratings.first;
     var lowest = ratings.first;
+    var sum = 0;
+    for (final value in ratings) {
