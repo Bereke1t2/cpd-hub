@@ -91,3 +91,4 @@ class RatingUtils {
       count: ratings.length,
       current: ratings.last,
       peak: peak,
+      lowest: lowest,
