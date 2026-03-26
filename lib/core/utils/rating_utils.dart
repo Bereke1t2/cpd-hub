@@ -89,3 +89,5 @@ class RatingUtils {
     }
     return RatingSummary(
       count: ratings.length,
+      current: ratings.last,
+      peak: peak,
