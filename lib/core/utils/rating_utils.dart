@@ -101,3 +101,4 @@ class RatingUtils {
   static List<double> normalizeSeries(List<int> ratings) {
     if (ratings.isEmpty) return const [];
     if (ratings.length == 1) return const [0.5];
+    var minVal = ratings.first;
