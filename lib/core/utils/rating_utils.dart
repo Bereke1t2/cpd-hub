@@ -83,3 +83,4 @@ class RatingUtils {
     var lowest = ratings.first;
     var sum = 0;
     for (final value in ratings) {
+      if (value > peak) peak = value;
