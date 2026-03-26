@@ -86,3 +86,5 @@ class RatingUtils {
       if (value > peak) peak = value;
       if (value < lowest) lowest = value;
       sum += value;
+    }
+    return RatingSummary(
