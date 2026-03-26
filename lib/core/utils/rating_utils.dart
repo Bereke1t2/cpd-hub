@@ -88,3 +88,4 @@ class RatingUtils {
       sum += value;
     }
     return RatingSummary(
+      count: ratings.length,
