@@ -94,3 +94,5 @@ class RatingUtils {
       lowest: lowest,
       average: sum / ratings.length,
       totalDelta: ratings.last - ratings.first,
+    );
+  }
