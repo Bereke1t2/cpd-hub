@@ -96,3 +96,4 @@ class RatingUtils {
       totalDelta: ratings.last - ratings.first,
     );
   }
+
