@@ -92,3 +92,5 @@ class RatingUtils {
       current: ratings.last,
       peak: peak,
       lowest: lowest,
+      average: sum / ratings.length,
+      totalDelta: ratings.last - ratings.first,
