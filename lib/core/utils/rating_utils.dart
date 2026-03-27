@@ -107,3 +107,5 @@ class RatingUtils {
       if (value < minVal) minVal = value;
       if (value > maxVal) maxVal = value;
     }
+    final range = maxVal - minVal;
+    if (range == 0) {
