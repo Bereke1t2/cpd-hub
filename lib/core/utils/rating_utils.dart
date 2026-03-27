@@ -112,3 +112,4 @@ class RatingUtils {
       return List<double>.filled(ratings.length, 0.5, growable: false);
     }
     return ratings
+        .map((value) => (value - minVal) / range)
