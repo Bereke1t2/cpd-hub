@@ -102,3 +102,5 @@ class RatingUtils {
     if (ratings.isEmpty) return const [];
     if (ratings.length == 1) return const [0.5];
     var minVal = ratings.first;
+    var maxVal = ratings.first;
+    for (final value in ratings) {
