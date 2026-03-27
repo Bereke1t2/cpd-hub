@@ -104,3 +104,4 @@ class RatingUtils {
     var minVal = ratings.first;
     var maxVal = ratings.first;
     for (final value in ratings) {
+      if (value < minVal) minVal = value;
