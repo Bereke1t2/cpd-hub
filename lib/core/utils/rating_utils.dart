@@ -109,3 +109,4 @@ class RatingUtils {
     }
     final range = maxVal - minVal;
     if (range == 0) {
+      return List<double>.filled(ratings.length, 0.5, growable: false);
