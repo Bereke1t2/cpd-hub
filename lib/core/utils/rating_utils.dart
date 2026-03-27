@@ -113,3 +113,5 @@ class RatingUtils {
     }
     return ratings
         .map((value) => (value - minVal) / range)
+        .toList(growable: false);
+  }
