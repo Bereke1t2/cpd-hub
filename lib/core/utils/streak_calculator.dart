@@ -5,3 +5,5 @@ class StreakStats {
   const StreakStats({
     required this.currentStreak,
     required this.longestStreak,
+    required this.activeDays,
+    required this.totalActivity,
