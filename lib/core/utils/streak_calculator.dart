@@ -10,3 +10,4 @@ class StreakStats {
     required this.consistencyRate,
   });
 
+  final int currentStreak;
