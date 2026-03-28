@@ -3,3 +3,5 @@ import 'date_formatters.dart';
 /// Calculated consistency and streak statistics for a user's activity history.
 class StreakStats {
   const StreakStats({
+    required this.currentStreak,
+    required this.longestStreak,
