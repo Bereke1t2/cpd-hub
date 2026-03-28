@@ -8,3 +8,5 @@ class StreakStats {
     required this.activeDays,
     required this.totalActivity,
     required this.consistencyRate,
+  });
+
