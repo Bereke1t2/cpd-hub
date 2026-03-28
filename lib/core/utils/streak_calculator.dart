@@ -7,3 +7,4 @@ class StreakStats {
     required this.longestStreak,
     required this.activeDays,
     required this.totalActivity,
+    required this.consistencyRate,
