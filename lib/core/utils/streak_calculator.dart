@@ -26,3 +26,5 @@ class StreakCalculator {
   /// Computes current/longest streaks and consistency over [countsByDay].
   ///
   /// Keys are normalized to UTC calendar day keys (`YYYY-MM-DD`). Only positive
+  /// counts count as active days.
+  static StreakStats compute(
