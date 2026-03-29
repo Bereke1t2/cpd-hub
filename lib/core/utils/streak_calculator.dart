@@ -23,3 +23,4 @@ class StreakStats {
 class StreakCalculator {
   StreakCalculator._();
 
+  /// Computes current/longest streaks and consistency over [countsByDay].
