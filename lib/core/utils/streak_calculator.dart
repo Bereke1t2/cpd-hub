@@ -11,3 +11,5 @@ class StreakStats {
   });
 
   final int currentStreak;
+  final int longestStreak;
+  final int activeDays;
