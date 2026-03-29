@@ -21,3 +21,5 @@ class StreakStats {
 
 /// Pure helpers for computing coding streaks and heatmap intensity levels.
 class StreakCalculator {
+  StreakCalculator._();
+
