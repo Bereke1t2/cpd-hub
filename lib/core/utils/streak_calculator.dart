@@ -24,3 +24,5 @@ class StreakCalculator {
   StreakCalculator._();
 
   /// Computes current/longest streaks and consistency over [countsByDay].
+  ///
+  /// Keys are normalized to UTC calendar day keys (`YYYY-MM-DD`). Only positive
