@@ -15,3 +15,4 @@ class StreakStats {
   final int activeDays;
   final int totalActivity;
 
+  /// Fraction of days in the inspected window with at least one activity (0.0..1.0).
