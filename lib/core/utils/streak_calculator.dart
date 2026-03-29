@@ -28,3 +28,4 @@ class StreakCalculator {
   /// Keys are normalized to UTC calendar day keys (`YYYY-MM-DD`). Only positive
   /// counts count as active days.
   static StreakStats compute(
+    Map<DateTime, int> countsByDay, {
