@@ -18,3 +18,4 @@ class StreakStats {
   /// Fraction of days in the inspected window with at least one activity (0.0..1.0).
   final double consistencyRate;
 }
+
