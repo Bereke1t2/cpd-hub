@@ -19,3 +19,5 @@ class StreakStats {
   final double consistencyRate;
 }
 
+/// Pure helpers for computing coding streaks and heatmap intensity levels.
+class StreakCalculator {
