@@ -32,3 +32,5 @@ class StreakCalculator {
     DateTime? asOf,
     int windowDays = 30,
   }) {
+    final normalized = <String, int>{};
+    countsByDay.forEach((date, count) {
