@@ -31,3 +31,4 @@ class StreakCalculator {
     Map<DateTime, int> countsByDay, {
     DateTime? asOf,
     int windowDays = 30,
+  }) {
