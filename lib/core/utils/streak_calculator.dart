@@ -39,3 +39,4 @@ class StreakCalculator {
       normalized[key] = (normalized[key] ?? 0) + count;
     });
 
+    final totalActivity = normalized.values.fold<int>(0, (sum, c) => sum + c);
