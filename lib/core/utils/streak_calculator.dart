@@ -29,3 +29,5 @@ class StreakCalculator {
   /// counts count as active days.
   static StreakStats compute(
     Map<DateTime, int> countsByDay, {
+    DateTime? asOf,
+    int windowDays = 30,
