@@ -53,3 +53,5 @@ class StreakCalculator {
       currentStreak++;
       cursor = cursor.subtract(const Duration(days: 1));
     }
+
+    // Longest streak across all sorted active calendar days.
