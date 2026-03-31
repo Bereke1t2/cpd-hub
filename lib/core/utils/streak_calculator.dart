@@ -48,3 +48,5 @@ class StreakCalculator {
     if (!normalized.containsKey(DateFormatters.toIsoDayKey(cursor))) {
       cursor = cursor.subtract(const Duration(days: 1));
     }
+    var currentStreak = 0;
+    while (normalized.containsKey(DateFormatters.toIsoDayKey(cursor))) {
