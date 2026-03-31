@@ -45,3 +45,5 @@ class StreakCalculator {
 
     // Current streak allows starting from today or yesterday if today is empty.
     var cursor = referenceDay;
+    if (!normalized.containsKey(DateFormatters.toIsoDayKey(cursor))) {
+      cursor = cursor.subtract(const Duration(days: 1));
