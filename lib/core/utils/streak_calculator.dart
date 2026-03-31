@@ -44,3 +44,4 @@ class StreakCalculator {
     final referenceDay = DateFormatters.startOfUtcDay(asOf ?? DateTime.now());
 
     // Current streak allows starting from today or yesterday if today is empty.
+    var cursor = referenceDay;
