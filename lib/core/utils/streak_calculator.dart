@@ -42,3 +42,5 @@ class StreakCalculator {
     final totalActivity = normalized.values.fold<int>(0, (sum, c) => sum + c);
     final activeDays = normalized.length;
     final referenceDay = DateFormatters.startOfUtcDay(asOf ?? DateTime.now());
+
+    // Current streak allows starting from today or yesterday if today is empty.
