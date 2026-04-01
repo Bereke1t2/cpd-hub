@@ -73,3 +73,4 @@ class StreakCalculator {
       if (run > longestStreak) longestStreak = run;
       previous = day;
     }
+
