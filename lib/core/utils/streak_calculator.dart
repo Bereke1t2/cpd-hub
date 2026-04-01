@@ -63,3 +63,4 @@ class StreakCalculator {
 
     var longestStreak = 0;
     var run = 0;
+    DateTime? previous;
