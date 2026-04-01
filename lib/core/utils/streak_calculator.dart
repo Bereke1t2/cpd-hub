@@ -66,3 +66,5 @@ class StreakCalculator {
     DateTime? previous;
     for (final day in sortedDays) {
       if (previous != null && DateFormatters.daysBetweenUtc(previous, day) == 1) {
+        run++;
+      } else {
