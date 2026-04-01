@@ -68,3 +68,4 @@ class StreakCalculator {
       if (previous != null && DateFormatters.daysBetweenUtc(previous, day) == 1) {
         run++;
       } else {
+        run = 1;
