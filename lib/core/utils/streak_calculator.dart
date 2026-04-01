@@ -56,3 +56,5 @@ class StreakCalculator {
 
     // Longest streak across all sorted active calendar days.
     final sortedDays = normalized.keys
+        .map(DateFormatters.parseIsoDayKey)
+        .whereType<DateTime>()
