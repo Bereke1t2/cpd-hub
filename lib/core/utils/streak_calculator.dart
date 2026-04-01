@@ -74,3 +74,5 @@ class StreakCalculator {
       previous = day;
     }
 
+    var consistencyRate = 0.0;
+    if (windowDays > 0) {
