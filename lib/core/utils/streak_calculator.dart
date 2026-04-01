@@ -58,3 +58,5 @@ class StreakCalculator {
     final sortedDays = normalized.keys
         .map(DateFormatters.parseIsoDayKey)
         .whereType<DateTime>()
+        .toList()
+      ..sort();
