@@ -61,3 +61,5 @@ class StreakCalculator {
         .toList()
       ..sort();
 
+    var longestStreak = 0;
+    var run = 0;
