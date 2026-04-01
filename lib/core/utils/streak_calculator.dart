@@ -64,3 +64,5 @@ class StreakCalculator {
     var longestStreak = 0;
     var run = 0;
     DateTime? previous;
+    for (final day in sortedDays) {
+      if (previous != null && DateFormatters.daysBetweenUtc(previous, day) == 1) {
