@@ -77,3 +77,5 @@ class StreakCalculator {
     var consistencyRate = 0.0;
     if (windowDays > 0) {
       var activeInWindow = 0;
+      for (var i = 0; i < windowDays; i++) {
+        final day = referenceDay.subtract(Duration(days: i));
