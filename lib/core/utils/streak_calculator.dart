@@ -76,3 +76,4 @@ class StreakCalculator {
 
     var consistencyRate = 0.0;
     if (windowDays > 0) {
+      var activeInWindow = 0;
