@@ -69,3 +69,5 @@ class StreakCalculator {
         run++;
       } else {
         run = 1;
+      }
+      if (run > longestStreak) longestStreak = run;
