@@ -60,3 +60,4 @@ class StreakCalculator {
         .whereType<DateTime>()
         .toList()
       ..sort();
+
