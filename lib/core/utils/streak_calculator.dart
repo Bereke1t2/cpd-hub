@@ -85,3 +85,5 @@ class StreakCalculator {
       }
       consistencyRate = activeInWindow / windowDays;
     }
+
+    return StreakStats(
