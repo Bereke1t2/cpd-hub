@@ -81,3 +81,4 @@ class StreakCalculator {
         final day = referenceDay.subtract(Duration(days: i));
         if (normalized.containsKey(DateFormatters.toIsoDayKey(day))) {
           activeInWindow++;
+        }
