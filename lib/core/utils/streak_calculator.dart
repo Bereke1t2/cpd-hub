@@ -79,3 +79,5 @@ class StreakCalculator {
       var activeInWindow = 0;
       for (var i = 0; i < windowDays; i++) {
         final day = referenceDay.subtract(Duration(days: i));
+        if (normalized.containsKey(DateFormatters.toIsoDayKey(day))) {
+          activeInWindow++;
