@@ -82,3 +82,5 @@ class StreakCalculator {
         if (normalized.containsKey(DateFormatters.toIsoDayKey(day))) {
           activeInWindow++;
         }
+      }
+      consistencyRate = activeInWindow / windowDays;
