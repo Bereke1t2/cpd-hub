@@ -89,3 +89,4 @@ class StreakCalculator {
     return StreakStats(
       currentStreak: currentStreak,
       longestStreak: longestStreak,
+      activeDays: activeDays,
