@@ -90,3 +90,5 @@ class StreakCalculator {
       currentStreak: currentStreak,
       longestStreak: longestStreak,
       activeDays: activeDays,
+      totalActivity: totalActivity,
+      consistencyRate: consistencyRate,
