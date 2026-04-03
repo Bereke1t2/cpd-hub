@@ -95,3 +95,5 @@ class StreakCalculator {
     );
   }
 
+  /// Maps an activity count to a discrete heatmap intensity bucket (`0..4`).
+  static int heatmapLevel(int count, {int maxCount = 8}) {
