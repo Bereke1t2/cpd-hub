@@ -92,3 +92,4 @@ class StreakCalculator {
       activeDays: activeDays,
       totalActivity: totalActivity,
       consistencyRate: consistencyRate,
+    );
