@@ -98,3 +98,5 @@ class StreakCalculator {
   /// Maps an activity count to a discrete heatmap intensity bucket (`0..4`).
   static int heatmapLevel(int count, {int maxCount = 8}) {
     if (count <= 0) return 0;
+    if (maxCount <= 1) return 4;
+    final ratio = count / maxCount;
