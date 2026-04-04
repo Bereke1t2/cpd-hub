@@ -106,3 +106,5 @@ class StreakCalculator {
     return 4;
   }
 
+  /// Aggregates activity counts into [weeks] trailing 7-day buckets (oldest first).
+  static List<int> weeklyTotals(
