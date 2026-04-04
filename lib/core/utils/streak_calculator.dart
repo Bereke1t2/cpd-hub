@@ -100,3 +100,4 @@ class StreakCalculator {
     if (count <= 0) return 0;
     if (maxCount <= 1) return 4;
     final ratio = count / maxCount;
+    if (ratio <= 0.25) return 1;
