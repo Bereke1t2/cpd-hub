@@ -105,3 +105,4 @@ class StreakCalculator {
     if (ratio <= 0.75) return 3;
     return 4;
   }
+
