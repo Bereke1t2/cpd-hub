@@ -110,3 +110,4 @@ class StreakCalculator {
   static List<int> weeklyTotals(
     Map<DateTime, int> countsByDay, {
     DateTime? asOf,
+    int weeks = 12,
