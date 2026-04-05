@@ -113,3 +113,4 @@ class StreakCalculator {
     int weeks = 12,
   }) {
     if (weeks <= 0) return const [];
+    final normalized = <String, int>{};
