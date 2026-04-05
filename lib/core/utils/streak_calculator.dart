@@ -114,3 +114,5 @@ class StreakCalculator {
   }) {
     if (weeks <= 0) return const [];
     final normalized = <String, int>{};
+    countsByDay.forEach((date, count) {
+      if (count <= 0) return;
