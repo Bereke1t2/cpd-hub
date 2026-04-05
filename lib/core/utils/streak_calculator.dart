@@ -111,3 +111,5 @@ class StreakCalculator {
     Map<DateTime, int> countsByDay, {
     DateTime? asOf,
     int weeks = 12,
+  }) {
+    if (weeks <= 0) return const [];
