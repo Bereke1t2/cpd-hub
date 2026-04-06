@@ -116,3 +116,5 @@ class StreakCalculator {
     final normalized = <String, int>{};
     countsByDay.forEach((date, count) {
       if (count <= 0) return;
+      final key = DateFormatters.toIsoDayKey(date);
+      normalized[key] = (normalized[key] ?? 0) + count;
