@@ -124,3 +124,5 @@ class StreakCalculator {
     final buckets = List<int>.filled(weeks, 0);
     for (var dayOffset = 0; dayOffset < weeks * 7; dayOffset++) {
       final day = referenceDay.subtract(Duration(days: dayOffset));
+      final count = normalized[DateFormatters.toIsoDayKey(day)] ?? 0;
+      final bucketFromEnd = dayOffset ~/ 7;
