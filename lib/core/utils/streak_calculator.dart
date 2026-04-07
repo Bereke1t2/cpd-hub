@@ -119,3 +119,5 @@ class StreakCalculator {
       final key = DateFormatters.toIsoDayKey(date);
       normalized[key] = (normalized[key] ?? 0) + count;
     });
+
+    final referenceDay = DateFormatters.startOfUtcDay(asOf ?? DateTime.now());
