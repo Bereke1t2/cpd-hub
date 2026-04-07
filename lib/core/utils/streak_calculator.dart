@@ -127,3 +127,5 @@ class StreakCalculator {
       final count = normalized[DateFormatters.toIsoDayKey(day)] ?? 0;
       final bucketFromEnd = dayOffset ~/ 7;
       buckets[weeks - 1 - bucketFromEnd] += count;
+    }
+    return buckets;
