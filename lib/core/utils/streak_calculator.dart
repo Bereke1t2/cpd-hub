@@ -121,3 +121,4 @@ class StreakCalculator {
     });
 
     final referenceDay = DateFormatters.startOfUtcDay(asOf ?? DateTime.now());
+    final buckets = List<int>.filled(weeks, 0);
