@@ -118,3 +118,4 @@ class StreakCalculator {
       if (count <= 0) return;
       final key = DateFormatters.toIsoDayKey(date);
       normalized[key] = (normalized[key] ?? 0) + count;
+    });
