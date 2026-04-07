@@ -129,3 +129,4 @@ class StreakCalculator {
       buckets[weeks - 1 - bucketFromEnd] += count;
     }
     return buckets;
+  }
