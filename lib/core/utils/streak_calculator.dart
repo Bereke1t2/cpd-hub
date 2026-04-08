@@ -130,3 +130,4 @@ class StreakCalculator {
     }
     return buckets;
   }
+}
