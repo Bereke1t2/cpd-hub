@@ -7,3 +7,5 @@ class StringUtils {
     final trimmed = input.trim();
     if (trimmed.isEmpty || maxLetters <= 0) return '';
     final parts = trimmed
+        .split(RegExp(r'[\s._\-]+'))
+        .where((part) => part.isNotEmpty)
