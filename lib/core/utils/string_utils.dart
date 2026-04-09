@@ -9,3 +9,4 @@ class StringUtils {
     final parts = trimmed
         .split(RegExp(r'[\s._\-]+'))
         .where((part) => part.isNotEmpty)
+        .toList();
