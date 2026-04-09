@@ -4,3 +4,4 @@ class StringUtils {
 
   /// Extracts up to [maxLetters] uppercase initials from a full name or handle.
   static String initials(String input, {int maxLetters = 2}) {
+    final trimmed = input.trim();
