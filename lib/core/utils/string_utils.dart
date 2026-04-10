@@ -10,3 +10,5 @@ class StringUtils {
         .split(RegExp(r'[\s._\-]+'))
         .where((part) => part.isNotEmpty)
         .toList();
+    if (parts.isEmpty) return '';
+    if (parts.length == 1) {
