@@ -17,3 +17,4 @@ class StringUtils {
     }
     final buffer = StringBuffer();
     for (var i = 0; i < parts.length && buffer.length < maxLetters; i++) {
+      buffer.write(parts[i][0].toUpperCase());
