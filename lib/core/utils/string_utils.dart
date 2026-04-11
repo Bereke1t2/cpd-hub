@@ -15,3 +15,5 @@ class StringUtils {
       final word = parts.first;
       return word.substring(0, word.length < maxLetters ? word.length : maxLetters).toUpperCase();
     }
+    final buffer = StringBuffer();
+    for (var i = 0; i < parts.length && buffer.length < maxLetters; i++) {
