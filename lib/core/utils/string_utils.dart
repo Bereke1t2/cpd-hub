@@ -30,3 +30,4 @@ class StringUtils {
     return '${text.substring(0, maxLength - ellipsis.length).trimRight()}$ellipsis';
   }
 
+  /// Converts arbitrary text into a lowercase URL-safe slug.
