@@ -26,3 +26,5 @@ class StringUtils {
   static String truncate(String text, int maxLength, {String ellipsis = '...'}) {
     if (maxLength <= 0) return '';
     if (text.length <= maxLength) return text;
+    if (maxLength <= ellipsis.length) return text.substring(0, maxLength);
+    return '${text.substring(0, maxLength - ellipsis.length).trimRight()}$ellipsis';
