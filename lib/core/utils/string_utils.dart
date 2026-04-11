@@ -23,3 +23,5 @@ class StringUtils {
   }
 
   /// Truncates [text] to [maxLength] characters, appending [ellipsis] when cut.
+  static String truncate(String text, int maxLength, {String ellipsis = '...'}) {
+    if (maxLength <= 0) return '';
