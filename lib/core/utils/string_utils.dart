@@ -22,3 +22,4 @@ class StringUtils {
     return buffer.toString();
   }
 
+  /// Truncates [text] to [maxLength] characters, appending [ellipsis] when cut.
