@@ -20,3 +20,5 @@ class StringUtils {
       buffer.write(parts[i][0].toUpperCase());
     }
     return buffer.toString();
+  }
+
