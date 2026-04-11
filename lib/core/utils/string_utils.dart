@@ -13,3 +13,5 @@ class StringUtils {
     if (parts.isEmpty) return '';
     if (parts.length == 1) {
       final word = parts.first;
+      return word.substring(0, word.length < maxLetters ? word.length : maxLetters).toUpperCase();
+    }
