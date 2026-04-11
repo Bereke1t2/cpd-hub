@@ -28,3 +28,5 @@ class StringUtils {
     if (text.length <= maxLength) return text;
     if (maxLength <= ellipsis.length) return text.substring(0, maxLength);
     return '${text.substring(0, maxLength - ellipsis.length).trimRight()}$ellipsis';
+  }
+
