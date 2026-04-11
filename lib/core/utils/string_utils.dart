@@ -12,3 +12,4 @@ class StringUtils {
         .toList();
     if (parts.isEmpty) return '';
     if (parts.length == 1) {
+      final word = parts.first;
