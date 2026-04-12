@@ -33,3 +33,4 @@ class StringUtils {
   /// Converts arbitrary text into a lowercase URL-safe slug.
   static String slugify(String input) {
     return input
+        .trim()
