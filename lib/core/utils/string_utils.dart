@@ -41,3 +41,4 @@ class StringUtils {
   }
 
   /// Formats a singular or plural noun based on [count].
+  static String pluralize(int count, String singular, {String? plural}) {
