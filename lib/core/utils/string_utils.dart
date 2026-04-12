@@ -49,3 +49,4 @@ class StringUtils {
   /// Formats integers compactly (`950`, `1.2K`, `3.4M`).
   static String formatCompactCount(int value) {
     final abs = value.abs();
+    final sign = value < 0 ? '-' : '';
