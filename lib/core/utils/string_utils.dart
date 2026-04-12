@@ -46,3 +46,4 @@ class StringUtils {
     return '$count $word';
   }
 
+  /// Formats integers compactly (`950`, `1.2K`, `3.4M`).
