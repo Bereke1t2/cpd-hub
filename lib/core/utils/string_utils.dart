@@ -39,3 +39,5 @@ class StringUtils {
         .replaceAll(RegExp(r'[\s\-]+'), '-')
         .replaceAll(RegExp(r'^-+|-+$'), '');
   }
+
+  /// Formats a singular or plural noun based on [count].
