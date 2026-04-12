@@ -50,3 +50,5 @@ class StringUtils {
   static String formatCompactCount(int value) {
     final abs = value.abs();
     final sign = value < 0 ? '-' : '';
+    if (abs < 1000) return '$value';
+    if (abs < 1000000) {
