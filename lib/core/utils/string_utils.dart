@@ -54,3 +54,4 @@ class StringUtils {
     if (abs < 1000000) {
       final scaled = abs / 1000;
       return '$sign${_stripTrailingZero(scaled.toStringAsFixed(1))}K';
+    }
