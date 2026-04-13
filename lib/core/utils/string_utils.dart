@@ -55,3 +55,5 @@ class StringUtils {
       final scaled = abs / 1000;
       return '$sign${_stripTrailingZero(scaled.toStringAsFixed(1))}K';
     }
+    final scaled = abs / 1000000;
+    return '$sign${_stripTrailingZero(scaled.toStringAsFixed(1))}M';
