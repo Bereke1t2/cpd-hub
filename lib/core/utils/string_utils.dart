@@ -62,3 +62,4 @@ class StringUtils {
   /// Collapses repeated whitespace and lowercases a search query.
   static String normalizeQuery(String query) {
     return query.trim().toLowerCase().replaceAll(RegExp(r'\s+'), ' ');
+  }
