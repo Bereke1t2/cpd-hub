@@ -63,3 +63,5 @@ class StringUtils {
   static String normalizeQuery(String query) {
     return query.trim().toLowerCase().replaceAll(RegExp(r'\s+'), ' ');
   }
+
+  static String _stripTrailingZero(String formatted) {
