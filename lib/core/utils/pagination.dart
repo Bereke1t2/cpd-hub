@@ -1,3 +1,5 @@
 /// Immutable result of slicing an in-memory collection into pages.
 class PageSlice<T> {
   const PageSlice({
+    required this.items,
+    required this.page,
