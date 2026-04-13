@@ -67,3 +67,4 @@ class StringUtils {
   static String _stripTrailingZero(String formatted) {
     return formatted.endsWith('.0')
         ? formatted.substring(0, formatted.length - 2)
+        : formatted;
