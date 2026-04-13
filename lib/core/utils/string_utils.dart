@@ -58,3 +58,5 @@ class StringUtils {
     final scaled = abs / 1000000;
     return '$sign${_stripTrailingZero(scaled.toStringAsFixed(1))}M';
   }
+
+  /// Collapses repeated whitespace and lowercases a search query.
