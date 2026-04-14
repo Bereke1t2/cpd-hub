@@ -6,3 +6,4 @@ class PageSlice<T> {
     required this.pageSize,
     required this.totalItems,
   });
+
