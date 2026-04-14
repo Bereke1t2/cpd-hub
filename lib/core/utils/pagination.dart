@@ -3,3 +3,4 @@ class PageSlice<T> {
   const PageSlice({
     required this.items,
     required this.page,
+    required this.pageSize,
