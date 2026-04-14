@@ -9,3 +9,5 @@ class PageSlice<T> {
 
   final List<T> items;
   final int page;
+  final int pageSize;
+  final int totalItems;
