@@ -7,3 +7,5 @@ class PageSlice<T> {
     required this.totalItems,
   });
 
+  final List<T> items;
+  final int page;
