@@ -12,3 +12,5 @@ class PageSlice<T> {
   final int pageSize;
   final int totalItems;
 
+  int get totalPages => totalItems <= 0 ? 1 : (totalItems / pageSize).ceil();
+  bool get hasNextPage => page < totalPages;
