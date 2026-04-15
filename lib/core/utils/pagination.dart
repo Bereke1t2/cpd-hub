@@ -36,3 +36,5 @@ class Pagination {
     required int page,
     required int pageSize,
   }) {
+    final safeSize = pageSize <= 0 ? 10 : pageSize;
+    final safePage = clampPage(page, source.length, safeSize);
