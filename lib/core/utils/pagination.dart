@@ -19,3 +19,4 @@ class PageSlice<T> {
 
 /// Pure pagination and list-merging utilities.
 class Pagination {
+  Pagination._();
