@@ -20,3 +20,5 @@ class PageSlice<T> {
 /// Pure pagination and list-merging utilities.
 class Pagination {
   Pagination._();
+
+  /// Clamps [page] into the valid inclusive range `1..totalPages`.
