@@ -30,3 +30,5 @@ class Pagination {
     return page;
   }
 
+  /// Slices [source] into a 1-indexed [PageSlice].
+  static PageSlice<T> paginate<T>(
