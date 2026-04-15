@@ -25,3 +25,5 @@ class Pagination {
   static int clampPage(int page, int totalItems, int pageSize) {
     final safeSize = pageSize <= 0 ? 1 : pageSize;
     final totalPages = totalItems <= 0 ? 1 : (totalItems / safeSize).ceil();
+    if (page < 1) return 1;
+    if (page > totalPages) return totalPages;
