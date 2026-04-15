@@ -22,3 +22,4 @@ class Pagination {
   Pagination._();
 
   /// Clamps [page] into the valid inclusive range `1..totalPages`.
+  static int clampPage(int page, int totalItems, int pageSize) {
