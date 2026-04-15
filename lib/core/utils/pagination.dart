@@ -17,3 +17,5 @@ class PageSlice<T> {
   bool get hasPreviousPage => page > 1;
 }
 
+/// Pure pagination and list-merging utilities.
+class Pagination {
