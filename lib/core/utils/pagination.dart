@@ -23,3 +23,5 @@ class Pagination {
 
   /// Clamps [page] into the valid inclusive range `1..totalPages`.
   static int clampPage(int page, int totalItems, int pageSize) {
+    final safeSize = pageSize <= 0 ? 1 : pageSize;
+    final totalPages = totalItems <= 0 ? 1 : (totalItems / safeSize).ceil();
