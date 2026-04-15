@@ -28,3 +28,5 @@ class Pagination {
     if (page < 1) return 1;
     if (page > totalPages) return totalPages;
     return page;
+  }
+
