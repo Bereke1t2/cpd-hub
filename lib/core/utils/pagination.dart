@@ -38,3 +38,5 @@ class Pagination {
   }) {
     final safeSize = pageSize <= 0 ? 10 : pageSize;
     final safePage = clampPage(page, source.length, safeSize);
+    if (source.isEmpty) {
+      return PageSlice<T>(
