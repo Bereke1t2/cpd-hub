@@ -48,3 +48,4 @@ class Pagination {
     }
     final start = (safePage - 1) * safeSize;
     final end = (start + safeSize).clamp(0, source.length);
+    return PageSlice<T>(
