@@ -44,3 +44,5 @@ class Pagination {
         page: 1,
         pageSize: safeSize,
         totalItems: 0,
+      );
+    }
