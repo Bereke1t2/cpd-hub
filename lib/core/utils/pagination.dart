@@ -40,3 +40,4 @@ class Pagination {
     final safePage = clampPage(page, source.length, safeSize);
     if (source.isEmpty) {
       return PageSlice<T>(
+        items: const [],
