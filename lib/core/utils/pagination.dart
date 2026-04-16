@@ -43,3 +43,4 @@ class Pagination {
         items: const [],
         page: 1,
         pageSize: safeSize,
+        totalItems: 0,
