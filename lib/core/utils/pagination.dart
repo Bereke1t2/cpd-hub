@@ -51,3 +51,4 @@ class Pagination {
     return PageSlice<T>(
       items: source.sublist(start, end),
       page: safePage,
+      pageSize: safeSize,
