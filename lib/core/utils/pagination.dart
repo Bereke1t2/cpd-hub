@@ -41,3 +41,5 @@ class Pagination {
     if (source.isEmpty) {
       return PageSlice<T>(
         items: const [],
+        page: 1,
+        pageSize: safeSize,
