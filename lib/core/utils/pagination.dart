@@ -52,3 +52,5 @@ class Pagination {
       items: source.sublist(start, end),
       page: safePage,
       pageSize: safeSize,
+      totalItems: source.length,
+    );
