@@ -68,3 +68,5 @@ class Pagination {
   static List<T> mergeUniqueById<T>(
     List<T> existing,
     List<T> incoming,
+    String Function(T item) idOf,
+  ) {
