@@ -59,3 +59,4 @@ class Pagination {
   /// Returns whether another page can be fetched given current item count.
   static bool hasMorePages({
     required int loadedCount,
+    required int totalCount,
