@@ -65,3 +65,5 @@ class Pagination {
   }
 
   /// Appends items from [incoming] whose ID is not already present in [existing].
+  static List<T> mergeUniqueById<T>(
+    List<T> existing,
