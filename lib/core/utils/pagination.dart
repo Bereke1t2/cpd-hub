@@ -60,3 +60,5 @@ class Pagination {
   static bool hasMorePages({
     required int loadedCount,
     required int totalCount,
+  }) {
+    return loadedCount < totalCount;
