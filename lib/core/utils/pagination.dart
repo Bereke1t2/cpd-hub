@@ -62,3 +62,5 @@ class Pagination {
     required int totalCount,
   }) {
     return loadedCount < totalCount;
+  }
+
