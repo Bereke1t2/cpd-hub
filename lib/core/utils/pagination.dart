@@ -64,3 +64,4 @@ class Pagination {
     return loadedCount < totalCount;
   }
 
+  /// Appends items from [incoming] whose ID is not already present in [existing].
