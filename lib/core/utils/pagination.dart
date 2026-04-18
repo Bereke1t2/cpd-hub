@@ -54,3 +54,5 @@ class Pagination {
       pageSize: safeSize,
       totalItems: source.length,
     );
+  }
+
