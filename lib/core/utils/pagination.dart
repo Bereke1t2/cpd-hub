@@ -77,3 +77,4 @@ class Pagination {
       if (seen.add(id)) merged.add(item);
     }
     for (final item in incoming) {
+      final id = idOf(item);
