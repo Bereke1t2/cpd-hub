@@ -72,3 +72,4 @@ class Pagination {
   ) {
     final seen = <String>{};
     final merged = <T>[];
+    for (final item in existing) {
