@@ -4,3 +4,5 @@ import 'dart:math' as math;
 class RetryPolicy {
   const RetryPolicy({
     this.maxAttempts = 3,
+    this.baseDelay = const Duration(milliseconds: 300),
+    this.maxDelay = const Duration(seconds: 5),
