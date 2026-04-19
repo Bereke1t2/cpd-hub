@@ -80,3 +80,4 @@ class Pagination {
       final id = idOf(item);
       if (seen.add(id)) merged.add(item);
     }
+    return merged;
