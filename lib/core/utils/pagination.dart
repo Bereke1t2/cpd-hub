@@ -81,3 +81,5 @@ class Pagination {
       if (seen.add(id)) merged.add(item);
     }
     return merged;
+  }
+}
