@@ -70,3 +70,5 @@ class Pagination {
     List<T> incoming,
     String Function(T item) idOf,
   ) {
+    final seen = <String>{};
+    final merged = <T>[];
