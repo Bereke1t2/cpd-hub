@@ -73,3 +73,5 @@ class Pagination {
     final seen = <String>{};
     final merged = <T>[];
     for (final item in existing) {
+      final id = idOf(item);
+      if (seen.add(id)) merged.add(item);
