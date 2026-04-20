@@ -22,3 +22,5 @@ class RetryPolicy {
         statusCode == 500 ||
         statusCode == 502 ||
         statusCode == 503 ||
+        statusCode == 504;
+  }
