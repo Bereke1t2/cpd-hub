@@ -9,3 +9,5 @@ class RetryPolicy {
     this.backoffFactor = 2.0,
   });
 
+  final int maxAttempts;
+  final Duration baseDelay;
