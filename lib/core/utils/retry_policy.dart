@@ -27,3 +27,5 @@ class RetryPolicy {
 
   /// Returns `true` if another attempt should be scheduled after [attempt].
   bool shouldRetry({
+    required int attempt,
+    int? statusCode,
