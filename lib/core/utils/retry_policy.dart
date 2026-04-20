@@ -14,3 +14,5 @@ class RetryPolicy {
   final Duration maxDelay;
   final double backoffFactor;
 
+  /// Returns `true` when [statusCode] represents a transient HTTP error.
+  static bool isRetryableStatusCode(int? statusCode) {
