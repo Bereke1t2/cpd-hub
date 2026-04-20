@@ -17,3 +17,5 @@ class RetryPolicy {
   /// Returns `true` when [statusCode] represents a transient HTTP error.
   static bool isRetryableStatusCode(int? statusCode) {
     if (statusCode == null) return false;
+    return statusCode == 408 ||
+        statusCode == 429 ||
