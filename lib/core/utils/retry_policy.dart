@@ -19,3 +19,4 @@ class RetryPolicy {
     if (statusCode == null) return false;
     return statusCode == 408 ||
         statusCode == 429 ||
+        statusCode == 500 ||
