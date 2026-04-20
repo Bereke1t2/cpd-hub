@@ -8,3 +8,4 @@ class RetryPolicy {
     this.maxDelay = const Duration(seconds: 5),
     this.backoffFactor = 2.0,
   });
+
