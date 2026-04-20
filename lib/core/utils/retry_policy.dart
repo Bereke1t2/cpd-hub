@@ -25,3 +25,5 @@ class RetryPolicy {
         statusCode == 504;
   }
 
+  /// Returns `true` if another attempt should be scheduled after [attempt].
+  bool shouldRetry({
