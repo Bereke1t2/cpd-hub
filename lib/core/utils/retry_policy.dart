@@ -29,3 +29,4 @@ class RetryPolicy {
   bool shouldRetry({
     required int attempt,
     int? statusCode,
+    bool isNetworkError = false,
