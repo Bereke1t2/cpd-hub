@@ -11,3 +11,4 @@ class RetryPolicy {
 
   final int maxAttempts;
   final Duration baseDelay;
+  final Duration maxDelay;
