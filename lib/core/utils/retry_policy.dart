@@ -20,3 +20,5 @@ class RetryPolicy {
     return statusCode == 408 ||
         statusCode == 429 ||
         statusCode == 500 ||
+        statusCode == 502 ||
+        statusCode == 503 ||
