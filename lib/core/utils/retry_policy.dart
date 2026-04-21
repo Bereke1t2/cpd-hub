@@ -30,3 +30,5 @@ class RetryPolicy {
     required int attempt,
     int? statusCode,
     bool isNetworkError = false,
+  }) {
+    if (attempt >= maxAttempts) return false;
