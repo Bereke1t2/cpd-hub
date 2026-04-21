@@ -35,3 +35,5 @@ class RetryPolicy {
     if (isNetworkError) return true;
     return isRetryableStatusCode(statusCode);
   }
+
+  /// Computes the delay before the retry following 1-indexed [attempt].
