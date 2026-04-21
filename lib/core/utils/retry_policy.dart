@@ -32,3 +32,4 @@ class RetryPolicy {
     bool isNetworkError = false,
   }) {
     if (attempt >= maxAttempts) return false;
+    if (isNetworkError) return true;
