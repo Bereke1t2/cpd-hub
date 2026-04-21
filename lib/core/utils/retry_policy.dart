@@ -48,3 +48,4 @@ class RetryPolicy {
     if (candidate > maxDelay) return maxDelay;
     if (candidate.isNegative) return Duration.zero;
     return candidate;
+  }
