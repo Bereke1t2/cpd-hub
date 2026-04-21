@@ -33,3 +33,5 @@ class RetryPolicy {
   }) {
     if (attempt >= maxAttempts) return false;
     if (isNetworkError) return true;
+    return isRetryableStatusCode(statusCode);
+  }
