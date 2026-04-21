@@ -45,3 +45,4 @@ class RetryPolicy {
   }
 
   Duration _clampDelay(Duration candidate) {
+    if (candidate > maxDelay) return maxDelay;
