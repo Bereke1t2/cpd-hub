@@ -43,3 +43,5 @@ class RetryPolicy {
     final ms = (baseDelay.inMilliseconds * multiplier).round();
     return _clampDelay(Duration(milliseconds: ms));
   }
+
+  Duration _clampDelay(Duration candidate) {
