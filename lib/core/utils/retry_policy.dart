@@ -41,3 +41,5 @@ class RetryPolicy {
     if (attempt <= 1) return _clampDelay(baseDelay);
     final multiplier = math.pow(backoffFactor, attempt - 1).toDouble();
     final ms = (baseDelay.inMilliseconds * multiplier).round();
+    return _clampDelay(Duration(milliseconds: ms));
+  }
