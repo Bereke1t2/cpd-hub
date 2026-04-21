@@ -46,3 +46,5 @@ class RetryPolicy {
 
   Duration _clampDelay(Duration candidate) {
     if (candidate > maxDelay) return maxDelay;
+    if (candidate.isNegative) return Duration.zero;
+    return candidate;
