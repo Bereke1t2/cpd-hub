@@ -38,3 +38,5 @@ class RetryPolicy {
 
   /// Computes the delay before the retry following 1-indexed [attempt].
   Duration delayForAttempt(int attempt) {
+    if (attempt <= 1) return _clampDelay(baseDelay);
+    final multiplier = math.pow(backoffFactor, attempt - 1).toDouble();
