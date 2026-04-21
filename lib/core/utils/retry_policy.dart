@@ -37,3 +37,4 @@ class RetryPolicy {
   }
 
   /// Computes the delay before the retry following 1-indexed [attempt].
+  Duration delayForAttempt(int attempt) {
