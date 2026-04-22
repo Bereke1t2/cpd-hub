@@ -10,3 +10,4 @@ void main() {
       expect(DateFormatters.parseIsoDayKey(key), DateTime.utc(2026, 4, 7));
     });
 
+    test('parseIsoDayKey rejects malformed and impossible dates', () {
