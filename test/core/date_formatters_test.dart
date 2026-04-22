@@ -15,3 +15,4 @@ void main() {
       expect(DateFormatters.parseIsoDayKey('2026-13-01'), isNull);
       expect(DateFormatters.parseIsoDayKey('not-a-date'), isNull);
       expect(DateFormatters.parseIsoDayKey(''), isNull);
+    });
