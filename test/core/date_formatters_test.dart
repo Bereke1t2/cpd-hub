@@ -3,3 +3,5 @@ import 'package:lab_portal/core/utils/date_formatters.dart';
 
 void main() {
   group('DateFormatters', () {
+    test('toIsoDayKey and parseIsoDayKey round-trip UTC dates', () {
+      final date = DateTime.utc(2026, 4, 7, 18, 45);
