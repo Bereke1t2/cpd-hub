@@ -16,3 +16,5 @@ void main() {
       expect(DateFormatters.parseIsoDayKey('not-a-date'), isNull);
       expect(DateFormatters.parseIsoDayKey(''), isNull);
     });
+
+    test('startOfUtcDay truncates time component', () {
