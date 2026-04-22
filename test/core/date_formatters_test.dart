@@ -11,3 +11,5 @@ void main() {
     });
 
     test('parseIsoDayKey rejects malformed and impossible dates', () {
+      expect(DateFormatters.parseIsoDayKey('2026-02-30'), isNull);
+      expect(DateFormatters.parseIsoDayKey('2026-13-01'), isNull);
