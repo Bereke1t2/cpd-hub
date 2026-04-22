@@ -6,3 +6,5 @@ void main() {
     test('toIsoDayKey and parseIsoDayKey round-trip UTC dates', () {
       final date = DateTime.utc(2026, 4, 7, 18, 45);
       final key = DateFormatters.toIsoDayKey(date);
+      expect(key, '2026-04-07');
+      expect(DateFormatters.parseIsoDayKey(key), DateTime.utc(2026, 4, 7));
