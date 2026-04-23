@@ -31,3 +31,4 @@ void main() {
       );
     });
 
+    test('formatRelativeTime handles past and future offsets', () {
