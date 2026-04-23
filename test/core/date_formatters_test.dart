@@ -23,3 +23,4 @@ void main() {
     });
 
     test('formatShortDate formats with and without year', () {
+      final date = DateTime.utc(2026, 3, 15);
