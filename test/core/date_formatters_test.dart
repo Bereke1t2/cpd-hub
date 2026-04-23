@@ -21,3 +21,5 @@ void main() {
       final date = DateTime.utc(2026, 5, 19, 23, 59, 59);
       expect(DateFormatters.startOfUtcDay(date), DateTime.utc(2026, 5, 19));
     });
+
+    test('formatShortDate formats with and without year', () {
