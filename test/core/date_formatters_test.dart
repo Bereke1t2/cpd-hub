@@ -27,3 +27,5 @@ void main() {
       expect(DateFormatters.formatShortDate(date), 'Mar 15');
       expect(
         DateFormatters.formatShortDate(date, includeYear: true),
+        'Mar 15, 2026',
+      );
