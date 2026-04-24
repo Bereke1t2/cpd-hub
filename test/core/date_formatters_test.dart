@@ -45,3 +45,5 @@ void main() {
           now.subtract(const Duration(minutes: 5)),
           now: now,
         ),
+        '5m ago',
+      );
