@@ -50,3 +50,4 @@ void main() {
       expect(
         DateFormatters.formatRelativeTime(
           now.subtract(const Duration(hours: 3)),
+          now: now,
