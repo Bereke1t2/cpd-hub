@@ -35,3 +35,5 @@ void main() {
       final now = DateTime.utc(2026, 5, 10, 12, 0, 0);
       expect(
         DateFormatters.formatRelativeTime(
+          now.subtract(const Duration(seconds: 20)),
+          now: now,
