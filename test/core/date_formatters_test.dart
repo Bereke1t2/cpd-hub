@@ -48,3 +48,5 @@ void main() {
         '5m ago',
       );
       expect(
+        DateFormatters.formatRelativeTime(
+          now.subtract(const Duration(hours: 3)),
