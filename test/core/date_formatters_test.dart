@@ -40,3 +40,5 @@ void main() {
         ),
         'just now',
       );
+      expect(
+        DateFormatters.formatRelativeTime(
