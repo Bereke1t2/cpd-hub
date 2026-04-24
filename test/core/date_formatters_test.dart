@@ -56,3 +56,5 @@ void main() {
       );
       expect(
         DateFormatters.formatRelativeTime(
+          now.subtract(const Duration(days: 2)),
+          now: now,
