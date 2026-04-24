@@ -43,3 +43,5 @@ void main() {
       expect(
         DateFormatters.formatRelativeTime(
           now.subtract(const Duration(minutes: 5)),
+          now: now,
+        ),
