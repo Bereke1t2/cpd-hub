@@ -55,3 +55,4 @@ void main() {
         '3h ago',
       );
       expect(
+        DateFormatters.formatRelativeTime(
