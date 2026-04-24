@@ -37,3 +37,5 @@ void main() {
         DateFormatters.formatRelativeTime(
           now.subtract(const Duration(seconds: 20)),
           now: now,
+        ),
+        'just now',
