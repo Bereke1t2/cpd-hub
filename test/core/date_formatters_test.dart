@@ -61,3 +61,5 @@ void main() {
         ),
         '2d ago',
       );
+      expect(
+        DateFormatters.formatRelativeTime(
