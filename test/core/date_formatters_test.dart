@@ -69,3 +69,5 @@ void main() {
         '2w ago',
       );
       expect(
+        DateFormatters.formatRelativeTime(
+          now.add(const Duration(hours: 2, minutes: 30)),
