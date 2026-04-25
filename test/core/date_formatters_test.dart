@@ -64,3 +64,5 @@ void main() {
       expect(
         DateFormatters.formatRelativeTime(
           now.subtract(const Duration(days: 14)),
+          now: now,
+        ),
