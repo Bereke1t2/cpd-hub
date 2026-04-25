@@ -58,3 +58,5 @@ void main() {
         DateFormatters.formatRelativeTime(
           now.subtract(const Duration(days: 2)),
           now: now,
+        ),
+        '2d ago',
