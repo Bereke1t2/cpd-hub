@@ -77,3 +77,5 @@ void main() {
       );
     });
 
+    test('formatCompactDuration clamps negative values', () {
+      expect(DateFormatters.formatCompactDuration(const Duration(seconds: -5)), '0s');
