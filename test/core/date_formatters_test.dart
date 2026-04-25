@@ -66,3 +66,5 @@ void main() {
           now.subtract(const Duration(days: 14)),
           now: now,
         ),
+        '2w ago',
+      );
