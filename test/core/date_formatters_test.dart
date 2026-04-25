@@ -72,3 +72,5 @@ void main() {
         DateFormatters.formatRelativeTime(
           now.add(const Duration(hours: 2, minutes: 30)),
           now: now,
+        ),
+        'in 2h 30m',
