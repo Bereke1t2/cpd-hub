@@ -71,3 +71,4 @@ void main() {
       expect(
         DateFormatters.formatRelativeTime(
           now.add(const Duration(hours: 2, minutes: 30)),
+          now: now,
