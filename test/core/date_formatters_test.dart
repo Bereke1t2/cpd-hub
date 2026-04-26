@@ -88,3 +88,5 @@ void main() {
       expect(DateFormatters.formatCountdown(Duration.zero), '00:00:00');
       expect(
         DateFormatters.formatCountdown(
+          const Duration(hours: 1, minutes: 5, seconds: 9),
+        ),
