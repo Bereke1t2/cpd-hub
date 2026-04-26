@@ -84,3 +84,4 @@ void main() {
       expect(DateFormatters.formatCompactDuration(const Duration(minutes: 5, seconds: 12)), '5m 12s');
     });
 
+    test('formatCountdown formats HH:MM:SS and multi-day clocks', () {
