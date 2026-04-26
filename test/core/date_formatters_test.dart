@@ -79,3 +79,4 @@ void main() {
 
     test('formatCompactDuration clamps negative values', () {
       expect(DateFormatters.formatCompactDuration(const Duration(seconds: -5)), '0s');
+      expect(DateFormatters.formatCompactDuration(const Duration(days: 2, hours: 4)), '2d 4h');
