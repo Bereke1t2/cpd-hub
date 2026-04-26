@@ -90,3 +90,5 @@ void main() {
         DateFormatters.formatCountdown(
           const Duration(hours: 1, minutes: 5, seconds: 9),
         ),
+        '01:05:09',
+      );
