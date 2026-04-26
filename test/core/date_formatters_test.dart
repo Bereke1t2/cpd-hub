@@ -85,3 +85,5 @@ void main() {
     });
 
     test('formatCountdown formats HH:MM:SS and multi-day clocks', () {
+      expect(DateFormatters.formatCountdown(Duration.zero), '00:00:00');
+      expect(
