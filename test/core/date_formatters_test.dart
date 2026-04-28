@@ -103,3 +103,5 @@ void main() {
     test('daysBetweenUtc ignores intra-day timestamps', () {
       final a = DateTime.utc(2026, 3, 1, 23, 59);
       final b = DateTime.utc(2026, 3, 2, 0, 1);
+      expect(DateFormatters.daysBetweenUtc(a, b), 1);
+      expect(DateFormatters.daysBetweenUtc(b, a), -1);
