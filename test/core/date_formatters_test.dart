@@ -100,3 +100,4 @@ void main() {
       );
     });
 
+    test('daysBetweenUtc ignores intra-day timestamps', () {
