@@ -93,3 +93,5 @@ void main() {
         '01:05:09',
       );
       expect(
+        DateFormatters.formatCountdown(
+          const Duration(days: 3, hours: 2, minutes: 10, seconds: 4),
