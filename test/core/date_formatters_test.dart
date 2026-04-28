@@ -106,3 +106,5 @@ void main() {
       expect(DateFormatters.daysBetweenUtc(a, b), 1);
       expect(DateFormatters.daysBetweenUtc(b, a), -1);
     });
+  });
+}
