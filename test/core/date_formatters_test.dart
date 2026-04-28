@@ -105,3 +105,4 @@ void main() {
       final b = DateTime.utc(2026, 3, 2, 0, 1);
       expect(DateFormatters.daysBetweenUtc(a, b), 1);
       expect(DateFormatters.daysBetweenUtc(b, a), -1);
+    });
