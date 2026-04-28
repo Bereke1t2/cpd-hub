@@ -97,3 +97,4 @@ void main() {
           const Duration(days: 3, hours: 2, minutes: 10, seconds: 4),
         ),
         '3d 02:10:04',
+      );
