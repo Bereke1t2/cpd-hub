@@ -17,3 +17,5 @@ void main() {
       expect(Validators.isValidUsername('ab'), isFalse);
       expect(Validators.isValidUsername('.leading'), isFalse);
       expect(Validators.isValidUsername('trailing.'), isFalse);
+      expect(Validators.isValidUsername('two..dots'), isFalse);
+      expect(Validators.isValidUsername('bad handle'), isFalse);
