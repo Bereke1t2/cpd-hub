@@ -9,3 +9,5 @@ void main() {
       expect(Validators.isValidEmail('missing-at.com'), isFalse);
       expect(Validators.isValidEmail('bad@domain'), isFalse);
       expect(Validators.isValidEmail('   '), isFalse);
+    });
+
