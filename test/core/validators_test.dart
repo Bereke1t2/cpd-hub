@@ -15,3 +15,5 @@ void main() {
       expect(Validators.isValidUsername('bereket_01'), isTrue);
       expect(Validators.isValidUsername('cpd.user'), isTrue);
       expect(Validators.isValidUsername('ab'), isFalse);
+      expect(Validators.isValidUsername('.leading'), isFalse);
+      expect(Validators.isValidUsername('trailing.'), isFalse);
