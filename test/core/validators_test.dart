@@ -4,3 +4,5 @@ import 'package:lab_portal/core/utils/validators.dart';
 void main() {
   group('Validators', () {
     test('isValidEmail accepts standard emails and rejects invalid ones', () {
+      expect(Validators.isValidEmail('user@example.com'), isTrue);
+      expect(Validators.isValidEmail('first.last+tag@astu.edu.et'), isTrue);
