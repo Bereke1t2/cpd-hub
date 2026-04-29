@@ -14,3 +14,4 @@ void main() {
     test('isValidUsername enforces length and character rules', () {
       expect(Validators.isValidUsername('bereket_01'), isTrue);
       expect(Validators.isValidUsername('cpd.user'), isTrue);
+      expect(Validators.isValidUsername('ab'), isFalse);
