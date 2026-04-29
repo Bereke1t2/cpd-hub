@@ -7,3 +7,5 @@ void main() {
       expect(Validators.isValidEmail('user@example.com'), isTrue);
       expect(Validators.isValidEmail('first.last+tag@astu.edu.et'), isTrue);
       expect(Validators.isValidEmail('missing-at.com'), isFalse);
+      expect(Validators.isValidEmail('bad@domain'), isFalse);
+      expect(Validators.isValidEmail('   '), isFalse);
