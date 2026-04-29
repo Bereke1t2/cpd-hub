@@ -11,3 +11,4 @@ void main() {
       expect(Validators.isValidEmail('   '), isFalse);
     });
 
+    test('isValidUsername enforces length and character rules', () {
