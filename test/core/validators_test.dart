@@ -6,3 +6,4 @@ void main() {
     test('isValidEmail accepts standard emails and rejects invalid ones', () {
       expect(Validators.isValidEmail('user@example.com'), isTrue);
       expect(Validators.isValidEmail('first.last+tag@astu.edu.et'), isTrue);
+      expect(Validators.isValidEmail('missing-at.com'), isFalse);
