@@ -35,3 +35,4 @@ void main() {
       expect(Validators.isValidContestId('-leading'), isFalse);
     });
 
+    test('hasMinLength checks trimmed length', () {
