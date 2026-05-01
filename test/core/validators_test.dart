@@ -40,3 +40,4 @@ void main() {
       expect(Validators.hasMinLength('  ab  ', 3), isFalse);
     });
 
+    test('passwordStrengthScore and labels reflect complexity', () {
