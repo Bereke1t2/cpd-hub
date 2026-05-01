@@ -20,3 +20,5 @@ void main() {
       expect(Validators.isValidUsername('two..dots'), isFalse);
       expect(Validators.isValidUsername('bad handle'), isFalse);
     });
+
+    test('isValidHttpUrl allows only http and https URLs with host', () {
