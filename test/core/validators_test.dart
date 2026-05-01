@@ -23,3 +23,5 @@ void main() {
 
     test('isValidHttpUrl allows only http and https URLs with host', () {
       expect(Validators.isValidHttpUrl('https://codeforces.com/problemset'), isTrue);
+      expect(Validators.isValidHttpUrl('http://localhost:8000/api'), isTrue);
+      expect(Validators.isValidHttpUrl('ftp://example.com'), isFalse);
