@@ -22,3 +22,4 @@ void main() {
     });
 
     test('isValidHttpUrl allows only http and https URLs with host', () {
+      expect(Validators.isValidHttpUrl('https://codeforces.com/problemset'), isTrue);
