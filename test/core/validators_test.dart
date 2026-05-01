@@ -36,3 +36,5 @@ void main() {
     });
 
     test('hasMinLength checks trimmed length', () {
+      expect(Validators.hasMinLength('  abc  ', 3), isTrue);
+      expect(Validators.hasMinLength('  ab  ', 3), isFalse);
