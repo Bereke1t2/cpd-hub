@@ -32,3 +32,4 @@ void main() {
       expect(Validators.isValidContestId('codeforces-1932'), isTrue);
       expect(Validators.isValidContestId('atcoder-abc-350'), isTrue);
       expect(Validators.isValidContestId('Bad_ID'), isFalse);
+      expect(Validators.isValidContestId('-leading'), isFalse);
