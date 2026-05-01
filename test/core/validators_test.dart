@@ -27,3 +27,4 @@ void main() {
       expect(Validators.isValidHttpUrl('ftp://example.com'), isFalse);
       expect(Validators.isValidHttpUrl('/relative/path'), isFalse);
     });
+
