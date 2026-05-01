@@ -28,3 +28,5 @@ void main() {
       expect(Validators.isValidHttpUrl('/relative/path'), isFalse);
     });
 
+    test('isValidContestId accepts kebab-case IDs', () {
+      expect(Validators.isValidContestId('codeforces-1932'), isTrue);
