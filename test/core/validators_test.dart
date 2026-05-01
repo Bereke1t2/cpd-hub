@@ -25,3 +25,5 @@ void main() {
       expect(Validators.isValidHttpUrl('https://codeforces.com/problemset'), isTrue);
       expect(Validators.isValidHttpUrl('http://localhost:8000/api'), isTrue);
       expect(Validators.isValidHttpUrl('ftp://example.com'), isFalse);
+      expect(Validators.isValidHttpUrl('/relative/path'), isFalse);
+    });
