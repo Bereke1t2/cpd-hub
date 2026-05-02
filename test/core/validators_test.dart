@@ -44,3 +44,5 @@ void main() {
       expect(Validators.passwordStrengthScore(''), 0);
       expect(Validators.passwordStrengthLabel('abc'), 'Weak');
       expect(Validators.passwordStrengthLabel('abcdefgh'), 'Weak');
+      expect(Validators.passwordStrengthLabel('Abcdefgh'), 'Fair');
+      expect(Validators.passwordStrengthLabel('Abcdefg1'), 'Strong');
