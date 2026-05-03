@@ -49,3 +49,5 @@ void main() {
       expect(Validators.passwordStrengthLabel('Abcdef1!'), 'Very strong');
     });
 
+    test('form validators return user-friendly messages', () {
+      expect(Validators.validateEmail(''), 'Email is required.');
