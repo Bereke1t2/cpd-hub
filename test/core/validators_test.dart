@@ -52,3 +52,5 @@ void main() {
     test('form validators return user-friendly messages', () {
       expect(Validators.validateEmail(''), 'Email is required.');
       expect(Validators.validateEmail('bad'), isNotNull);
+      expect(Validators.validateEmail('dev@cpd.org'), isNull);
+
