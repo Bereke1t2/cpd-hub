@@ -48,3 +48,4 @@ void main() {
       expect(Validators.passwordStrengthLabel('Abcdefg1'), 'Strong');
       expect(Validators.passwordStrengthLabel('Abcdef1!'), 'Very strong');
     });
+
