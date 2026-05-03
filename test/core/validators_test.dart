@@ -54,3 +54,5 @@ void main() {
       expect(Validators.validateEmail('bad'), isNotNull);
       expect(Validators.validateEmail('dev@cpd.org'), isNull);
 
+      expect(Validators.validateUsername(''), 'Username is required.');
+      expect(Validators.validateUsername('a'), isNotNull);
