@@ -56,3 +56,4 @@ void main() {
 
       expect(Validators.validateUsername(''), 'Username is required.');
       expect(Validators.validateUsername('a'), isNotNull);
+      expect(Validators.validateUsername('valid_user'), isNull);
