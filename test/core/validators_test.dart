@@ -68,3 +68,5 @@ void main() {
       );
       expect(Validators.validateRequired('ok', fieldName: 'Handle'), isNull);
     });
+  });
+}
