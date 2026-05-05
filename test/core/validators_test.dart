@@ -60,3 +60,5 @@ void main() {
 
       expect(Validators.validatePassword(''), 'Password is required.');
       expect(Validators.validatePassword('short'), isNotNull);
+      expect(Validators.validatePassword('longenough'), isNull);
+
