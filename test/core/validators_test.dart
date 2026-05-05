@@ -64,3 +64,4 @@ void main() {
 
       expect(
         Validators.validateRequired('   ', fieldName: 'Handle'),
+        'Handle is required.',
