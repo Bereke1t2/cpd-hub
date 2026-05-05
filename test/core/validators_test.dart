@@ -67,3 +67,4 @@ void main() {
         'Handle is required.',
       );
       expect(Validators.validateRequired('ok', fieldName: 'Handle'), isNull);
+    });
