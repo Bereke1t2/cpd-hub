@@ -62,3 +62,5 @@ void main() {
       expect(Validators.validatePassword('short'), isNotNull);
       expect(Validators.validatePassword('longenough'), isNull);
 
+      expect(
+        Validators.validateRequired('   ', fieldName: 'Handle'),
