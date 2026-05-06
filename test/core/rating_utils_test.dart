@@ -17,3 +17,5 @@ void main() {
       expect(RatingUtils.tierForRating(3200), RatingTier.legendaryGrandmaster);
     });
 
+    test('formatDelta adds explicit sign for positive values', () {
+      expect(RatingUtils.formatDelta(42), '+42');
