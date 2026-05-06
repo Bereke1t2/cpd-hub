@@ -9,3 +9,5 @@ void main() {
       expect(RatingUtils.tierForRating(1200), RatingTier.pupil);
       expect(RatingUtils.tierForRating(1400), RatingTier.specialist);
       expect(RatingUtils.tierForRating(1600), RatingTier.expert);
+      expect(RatingUtils.tierForRating(1900), RatingTier.candidateMaster);
+      expect(RatingUtils.tierForRating(2100), RatingTier.master);
