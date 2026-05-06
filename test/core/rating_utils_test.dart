@@ -14,3 +14,5 @@ void main() {
       expect(RatingUtils.tierForRating(2300), RatingTier.internationalMaster);
       expect(RatingUtils.tierForRating(2400), RatingTier.grandmaster);
       expect(RatingUtils.tierForRating(2600), RatingTier.internationalGrandmaster);
+      expect(RatingUtils.tierForRating(3200), RatingTier.legendaryGrandmaster);
+    });
