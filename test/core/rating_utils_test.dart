@@ -19,3 +19,5 @@ void main() {
 
     test('formatDelta adds explicit sign for positive values', () {
       expect(RatingUtils.formatDelta(42), '+42');
+      expect(RatingUtils.formatDelta(-15), '-15');
+      expect(RatingUtils.formatDelta(0), '0');
