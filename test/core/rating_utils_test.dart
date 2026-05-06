@@ -24,3 +24,4 @@ void main() {
     });
 
     test('progressToNextTier stays within 0.0 and 1.0', () {
+      expect(RatingUtils.progressToNextTier(0), 0.0);
