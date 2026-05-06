@@ -22,3 +22,5 @@ void main() {
       expect(RatingUtils.formatDelta(-15), '-15');
       expect(RatingUtils.formatDelta(0), '0');
     });
+
+    test('progressToNextTier stays within 0.0 and 1.0', () {
