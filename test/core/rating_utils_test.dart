@@ -32,3 +32,4 @@ void main() {
     test('summarize returns null for empty list and accurate stats otherwise', () {
       expect(RatingUtils.summarize(const []), isNull);
       final summary = RatingUtils.summarize([1200, 1350, 1300, 1450])!;
+      expect(summary.count, 4);
