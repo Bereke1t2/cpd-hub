@@ -27,3 +27,5 @@ void main() {
       expect(RatingUtils.progressToNextTier(0), 0.0);
       expect(RatingUtils.progressToNextTier(1500), closeTo(0.5, 0.001));
       expect(RatingUtils.progressToNextTier(3500), 1.0);
+    });
+
