@@ -40,3 +40,5 @@ void main() {
       expect(summary.totalDelta, 250);
     });
 
+    test('normalizeSeries maps ratings to 0..1 sparkline values', () {
+      expect(RatingUtils.normalizeSeries(const []), isEmpty);
