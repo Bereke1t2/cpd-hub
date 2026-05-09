@@ -33,3 +33,5 @@ void main() {
       expect(RatingUtils.summarize(const []), isNull);
       final summary = RatingUtils.summarize([1200, 1350, 1300, 1450])!;
       expect(summary.count, 4);
+      expect(summary.current, 1450);
+      expect(summary.peak, 1450);
