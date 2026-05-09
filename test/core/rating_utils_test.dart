@@ -29,3 +29,4 @@ void main() {
       expect(RatingUtils.progressToNextTier(3500), 1.0);
     });
 
+    test('summarize returns null for empty list and accurate stats otherwise', () {
