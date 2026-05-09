@@ -35,3 +35,5 @@ void main() {
       expect(summary.count, 4);
       expect(summary.current, 1450);
       expect(summary.peak, 1450);
+      expect(summary.lowest, 1200);
+      expect(summary.average, closeTo(1325.0, 0.001));
