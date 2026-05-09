@@ -37,3 +37,4 @@ void main() {
       expect(summary.peak, 1450);
       expect(summary.lowest, 1200);
       expect(summary.average, closeTo(1325.0, 0.001));
+      expect(summary.totalDelta, 250);
