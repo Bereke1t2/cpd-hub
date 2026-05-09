@@ -42,3 +42,4 @@ void main() {
 
     test('normalizeSeries maps ratings to 0..1 sparkline values', () {
       expect(RatingUtils.normalizeSeries(const []), isEmpty);
+      expect(RatingUtils.normalizeSeries([1500]), [0.5]);
