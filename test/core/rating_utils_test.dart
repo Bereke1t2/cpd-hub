@@ -45,3 +45,4 @@ void main() {
       expect(RatingUtils.normalizeSeries([1500]), [0.5]);
       expect(RatingUtils.normalizeSeries([1500, 1500]), [0.5, 0.5]);
       expect(RatingUtils.normalizeSeries([1000, 1500, 2000]), [0.0, 0.5, 1.0]);
+    });
