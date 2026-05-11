@@ -8,3 +8,4 @@ void main() {
       final counts = <DateTime, int>{
         DateTime.utc(2026, 4, 1): 2,
         DateTime.utc(2026, 4, 2): 1,
+        DateTime.utc(2026, 4, 3): 4,
