@@ -9,3 +9,5 @@ void main() {
         DateTime.utc(2026, 4, 1): 2,
         DateTime.utc(2026, 4, 2): 1,
         DateTime.utc(2026, 4, 3): 4,
+        DateTime.utc(2026, 4, 4): 3,
+        DateTime.utc(2026, 4, 8): 1,
