@@ -27,3 +27,4 @@ void main() {
       final asOf = DateTime.utc(2026, 5, 5);
       final counts = <DateTime, int>{
         DateTime.utc(2026, 5, 3): 1,
+        DateTime.utc(2026, 5, 4): 2,
