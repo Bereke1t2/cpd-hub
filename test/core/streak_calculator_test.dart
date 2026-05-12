@@ -20,3 +20,5 @@ void main() {
       expect(stats.longestStreak, 4);
       expect(stats.activeDays, 7);
       expect(stats.totalActivity, 18);
+      expect(stats.consistencyRate, closeTo(0.7, 0.001));
+    });
