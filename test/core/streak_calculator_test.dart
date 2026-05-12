@@ -19,3 +19,4 @@ void main() {
       expect(stats.currentStreak, 3);
       expect(stats.longestStreak, 4);
       expect(stats.activeDays, 7);
+      expect(stats.totalActivity, 18);
