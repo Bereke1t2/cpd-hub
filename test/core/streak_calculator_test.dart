@@ -17,3 +17,5 @@ void main() {
 
       final stats = StreakCalculator.compute(counts, asOf: asOf, windowDays: 10);
       expect(stats.currentStreak, 3);
+      expect(stats.longestStreak, 4);
+      expect(stats.activeDays, 7);
