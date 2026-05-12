@@ -24,3 +24,4 @@ void main() {
     });
 
     test('keeps current streak alive when only yesterday is active', () {
+      final asOf = DateTime.utc(2026, 5, 5);
