@@ -22,3 +22,5 @@ void main() {
       expect(stats.totalActivity, 18);
       expect(stats.consistencyRate, closeTo(0.7, 0.001));
     });
+
+    test('keeps current streak alive when only yesterday is active', () {
