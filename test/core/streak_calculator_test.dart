@@ -35,3 +35,5 @@ void main() {
       expect(stats.longestStreak, 2);
     });
 
+    test('ignores zero and negative counts and merges same-day entries', () {
+      final asOf = DateTime.utc(2026, 5, 10);
