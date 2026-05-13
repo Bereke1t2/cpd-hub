@@ -48,3 +48,4 @@ void main() {
       expect(stats.activeDays, 1);
       expect(stats.totalActivity, 5);
       expect(stats.currentStreak, 1);
+    });
