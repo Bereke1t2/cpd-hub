@@ -49,3 +49,5 @@ void main() {
       expect(stats.totalActivity, 5);
       expect(stats.currentStreak, 1);
     });
+
+    test('heatmapLevel buckets activity counts into 0..4', () {
