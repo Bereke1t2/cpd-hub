@@ -38,3 +38,5 @@ void main() {
     test('ignores zero and negative counts and merges same-day entries', () {
       final asOf = DateTime.utc(2026, 5, 10);
       final counts = <DateTime, int>{
+        DateTime.utc(2026, 5, 10, 8): 2,
+        DateTime.utc(2026, 5, 10, 20): 3,
