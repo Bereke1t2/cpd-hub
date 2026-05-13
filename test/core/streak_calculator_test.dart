@@ -43,3 +43,5 @@ void main() {
         DateTime.utc(2026, 5, 9): 0,
         DateTime.utc(2026, 5, 8): -1,
       };
+
+      final stats = StreakCalculator.compute(counts, asOf: asOf, windowDays: 3);
