@@ -45,3 +45,4 @@ void main() {
       };
 
       final stats = StreakCalculator.compute(counts, asOf: asOf, windowDays: 3);
+      expect(stats.activeDays, 1);
