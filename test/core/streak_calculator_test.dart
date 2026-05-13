@@ -41,3 +41,5 @@ void main() {
         DateTime.utc(2026, 5, 10, 8): 2,
         DateTime.utc(2026, 5, 10, 20): 3,
         DateTime.utc(2026, 5, 9): 0,
+        DateTime.utc(2026, 5, 8): -1,
+      };
