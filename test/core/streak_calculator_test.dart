@@ -53,3 +53,4 @@ void main() {
     test('heatmapLevel buckets activity counts into 0..4', () {
       expect(StreakCalculator.heatmapLevel(0), 0);
       expect(StreakCalculator.heatmapLevel(1, maxCount: 8), 1);
+      expect(StreakCalculator.heatmapLevel(4, maxCount: 8), 2);
