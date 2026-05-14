@@ -70,3 +70,5 @@ void main() {
       final weeks = StreakCalculator.weeklyTotals(counts, asOf: asOf, weeks: 3);
       expect(weeks, [0, 4, 5]);
     });
+  });
+}
