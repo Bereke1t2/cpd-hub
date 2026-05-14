@@ -59,3 +59,5 @@ void main() {
       expect(StreakCalculator.heatmapLevel(20, maxCount: 8), 4);
     });
 
+    test('weeklyTotals aggregates trailing 7-day buckets oldest first', () {
+      final asOf = DateTime.utc(2026, 5, 14);
