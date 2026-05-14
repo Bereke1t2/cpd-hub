@@ -57,3 +57,5 @@ void main() {
       expect(StreakCalculator.heatmapLevel(6, maxCount: 8), 3);
       expect(StreakCalculator.heatmapLevel(8, maxCount: 8), 4);
       expect(StreakCalculator.heatmapLevel(20, maxCount: 8), 4);
+    });
+
