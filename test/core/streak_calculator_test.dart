@@ -67,3 +67,5 @@ void main() {
         DateTime.utc(2026, 5, 5): 4,
       };
 
+      final weeks = StreakCalculator.weeklyTotals(counts, asOf: asOf, weeks: 3);
+      expect(weeks, [0, 4, 5]);
