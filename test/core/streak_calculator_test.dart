@@ -62,3 +62,5 @@ void main() {
     test('weeklyTotals aggregates trailing 7-day buckets oldest first', () {
       final asOf = DateTime.utc(2026, 5, 14);
       final counts = <DateTime, int>{
+        DateTime.utc(2026, 5, 14): 3,
+        DateTime.utc(2026, 5, 10): 2,
