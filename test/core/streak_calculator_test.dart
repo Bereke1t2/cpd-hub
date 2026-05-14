@@ -65,3 +65,5 @@ void main() {
         DateTime.utc(2026, 5, 14): 3,
         DateTime.utc(2026, 5, 10): 2,
         DateTime.utc(2026, 5, 5): 4,
+      };
+
