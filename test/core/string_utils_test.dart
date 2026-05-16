@@ -17,3 +17,5 @@ void main() {
       expect(StringUtils.truncate('hello', 0), '');
     });
 
+    test('slugify converts titles into URL-safe slugs', () {
+      expect(StringUtils.slugify('Binary Search & Sorting!'), 'binary-search-sorting');
