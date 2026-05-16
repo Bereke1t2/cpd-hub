@@ -8,3 +8,4 @@ void main() {
       expect(StringUtils.initials('bereket_aschalew'), 'BA');
       expect(StringUtils.initials('cpd'), 'CP');
       expect(StringUtils.initials('   '), '');
+    });
