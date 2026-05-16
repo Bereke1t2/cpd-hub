@@ -11,3 +11,4 @@ void main() {
     });
 
     test('truncate cuts text cleanly with ellipsis', () {
+      expect(StringUtils.truncate('short', 10), 'short');
