@@ -9,3 +9,5 @@ void main() {
       expect(StringUtils.initials('cpd'), 'CP');
       expect(StringUtils.initials('   '), '');
     });
+
+    test('truncate cuts text cleanly with ellipsis', () {
