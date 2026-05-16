@@ -4,3 +4,5 @@ import 'package:lab_portal/core/utils/string_utils.dart';
 void main() {
   group('StringUtils', () {
     test('initials handles multi-word, single-word, and empty inputs', () {
+      expect(StringUtils.initials('Bereket Aschalew'), 'BA');
+      expect(StringUtils.initials('bereket_aschalew'), 'BA');
