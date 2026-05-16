@@ -14,3 +14,5 @@ void main() {
       expect(StringUtils.truncate('short', 10), 'short');
       expect(StringUtils.truncate('competitive programming', 14), 'competitive...');
       expect(StringUtils.truncate('hello', 2), 'he');
+      expect(StringUtils.truncate('hello', 0), '');
+    });
