@@ -6,3 +6,5 @@ void main() {
     test('initials handles multi-word, single-word, and empty inputs', () {
       expect(StringUtils.initials('Bereket Aschalew'), 'BA');
       expect(StringUtils.initials('bereket_aschalew'), 'BA');
+      expect(StringUtils.initials('cpd'), 'CP');
+      expect(StringUtils.initials('   '), '');
