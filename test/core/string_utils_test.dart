@@ -19,3 +19,4 @@ void main() {
 
     test('slugify converts titles into URL-safe slugs', () {
       expect(StringUtils.slugify('Binary Search & Sorting!'), 'binary-search-sorting');
+      expect(StringUtils.slugify('  DP --- Intro  '), 'dp-intro');
