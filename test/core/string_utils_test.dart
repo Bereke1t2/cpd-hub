@@ -12,3 +12,5 @@ void main() {
 
     test('truncate cuts text cleanly with ellipsis', () {
       expect(StringUtils.truncate('short', 10), 'short');
+      expect(StringUtils.truncate('competitive programming', 14), 'competitive...');
+      expect(StringUtils.truncate('hello', 2), 'he');
