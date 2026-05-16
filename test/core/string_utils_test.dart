@@ -16,3 +16,4 @@ void main() {
       expect(StringUtils.truncate('hello', 2), 'he');
       expect(StringUtils.truncate('hello', 0), '');
     });
+
