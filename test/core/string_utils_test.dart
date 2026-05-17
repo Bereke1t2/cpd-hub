@@ -25,3 +25,5 @@ void main() {
     test('pluralize handles singular, default plural, and custom plural', () {
       expect(StringUtils.pluralize(1, 'problem'), '1 problem');
       expect(StringUtils.pluralize(5, 'problem'), '5 problems');
+      expect(StringUtils.pluralize(2, 'entry', plural: 'entries'), '2 entries');
+    });
