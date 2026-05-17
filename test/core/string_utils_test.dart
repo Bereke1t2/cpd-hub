@@ -30,3 +30,5 @@ void main() {
 
     test('formatCompactCount formats thousands and millions cleanly', () {
       expect(StringUtils.formatCompactCount(42), '42');
+      expect(StringUtils.formatCompactCount(1000), '1K');
+      expect(StringUtils.formatCompactCount(1250), '1.3K');
