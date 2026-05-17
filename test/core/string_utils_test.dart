@@ -33,3 +33,5 @@ void main() {
       expect(StringUtils.formatCompactCount(1000), '1K');
       expect(StringUtils.formatCompactCount(1250), '1.3K');
       expect(StringUtils.formatCompactCount(2000000), '2M');
+      expect(StringUtils.formatCompactCount(-1500), '-1.5K');
+    });
