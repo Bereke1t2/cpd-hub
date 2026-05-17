@@ -28,3 +28,5 @@ void main() {
       expect(StringUtils.pluralize(2, 'entry', plural: 'entries'), '2 entries');
     });
 
+    test('formatCompactCount formats thousands and millions cleanly', () {
+      expect(StringUtils.formatCompactCount(42), '42');
