@@ -32,3 +32,4 @@ void main() {
       expect(StringUtils.formatCompactCount(42), '42');
       expect(StringUtils.formatCompactCount(1000), '1K');
       expect(StringUtils.formatCompactCount(1250), '1.3K');
+      expect(StringUtils.formatCompactCount(2000000), '2M');
