@@ -27,3 +27,4 @@ void main() {
       expect(StringUtils.pluralize(5, 'problem'), '5 problems');
       expect(StringUtils.pluralize(2, 'entry', plural: 'entries'), '2 entries');
     });
+
