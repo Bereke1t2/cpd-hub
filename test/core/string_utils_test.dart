@@ -36,3 +36,5 @@ void main() {
       expect(StringUtils.formatCompactCount(-1500), '-1.5K');
     });
 
+    test('normalizeQuery trims, lowercases, and collapses spaces', () {
+      expect(StringUtils.normalizeQuery('  Graph   Theory\tBFS  '), 'graph theory bfs');
