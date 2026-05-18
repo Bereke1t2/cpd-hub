@@ -40,3 +40,4 @@ void main() {
       expect(StringUtils.normalizeQuery('  Graph   Theory\tBFS  '), 'graph theory bfs');
     });
   });
+}
