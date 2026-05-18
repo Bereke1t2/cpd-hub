@@ -38,3 +38,5 @@ void main() {
 
     test('normalizeQuery trims, lowercases, and collapses spaces', () {
       expect(StringUtils.normalizeQuery('  Graph   Theory\tBFS  '), 'graph theory bfs');
+    });
+  });
