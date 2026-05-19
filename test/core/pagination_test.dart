@@ -6,3 +6,5 @@ void main() {
     test('clampPage bounds invalid page numbers', () {
       expect(Pagination.clampPage(0, 25, 10), 1);
       expect(Pagination.clampPage(5, 25, 10), 3);
+      expect(Pagination.clampPage(2, 25, 10), 2);
+      expect(Pagination.clampPage(1, 0, 10), 1);
