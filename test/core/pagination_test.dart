@@ -5,3 +5,4 @@ void main() {
   group('Pagination', () {
     test('clampPage bounds invalid page numbers', () {
       expect(Pagination.clampPage(0, 25, 10), 1);
+      expect(Pagination.clampPage(5, 25, 10), 3);
