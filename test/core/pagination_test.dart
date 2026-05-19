@@ -10,3 +10,4 @@ void main() {
       expect(Pagination.clampPage(1, 0, 10), 1);
     });
 
+    test('paginate slices items accurately and reports navigation flags', () {
