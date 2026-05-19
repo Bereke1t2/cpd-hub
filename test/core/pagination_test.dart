@@ -8,3 +8,5 @@ void main() {
       expect(Pagination.clampPage(5, 25, 10), 3);
       expect(Pagination.clampPage(2, 25, 10), 2);
       expect(Pagination.clampPage(1, 0, 10), 1);
+    });
+
