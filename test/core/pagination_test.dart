@@ -11,3 +11,5 @@ void main() {
     });
 
     test('paginate slices items accurately and reports navigation flags', () {
+      final items = List.generate(12, (i) => i + 1);
+      final page1 = Pagination.paginate(items, page: 1, pageSize: 5);
