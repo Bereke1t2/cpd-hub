@@ -30,3 +30,5 @@ void main() {
       expect(slice.page, 1);
       expect(slice.totalPages, 1);
       expect(slice.hasNextPage, isFalse);
+      expect(slice.hasPreviousPage, isFalse);
+    });
