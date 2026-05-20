@@ -29,3 +29,4 @@ void main() {
       expect(slice.items, isEmpty);
       expect(slice.page, 1);
       expect(slice.totalPages, 1);
+      expect(slice.hasNextPage, isFalse);
