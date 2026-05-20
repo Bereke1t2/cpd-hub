@@ -32,3 +32,5 @@ void main() {
       expect(slice.hasNextPage, isFalse);
       expect(slice.hasPreviousPage, isFalse);
     });
+
+    test('hasMorePages compares loaded and total counts', () {
