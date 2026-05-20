@@ -22,3 +22,5 @@ void main() {
       expect(page3.items, [11, 12]);
       expect(page3.hasPreviousPage, isTrue);
       expect(page3.hasNextPage, isFalse);
+    });
+
