@@ -24,3 +24,5 @@ void main() {
       expect(page3.hasNextPage, isFalse);
     });
 
+    test('paginate handles empty collections', () {
+      final slice = Pagination.paginate<int>(const [], page: 2, pageSize: 10);
