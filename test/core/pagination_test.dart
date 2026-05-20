@@ -18,3 +18,4 @@ void main() {
       expect(page1.hasPreviousPage, isFalse);
       expect(page1.hasNextPage, isTrue);
 
+      final page3 = Pagination.paginate(items, page: 3, pageSize: 5);
