@@ -34,3 +34,4 @@ void main() {
     });
 
     test('hasMorePages compares loaded and total counts', () {
+      expect(Pagination.hasMorePages(loadedCount: 10, totalCount: 20), isTrue);
