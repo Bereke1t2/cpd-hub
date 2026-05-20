@@ -27,3 +27,5 @@ void main() {
     test('paginate handles empty collections', () {
       final slice = Pagination.paginate<int>(const [], page: 2, pageSize: 10);
       expect(slice.items, isEmpty);
+      expect(slice.page, 1);
+      expect(slice.totalPages, 1);
