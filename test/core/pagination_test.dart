@@ -16,3 +16,5 @@ void main() {
       expect(page1.items, [1, 2, 3, 4, 5]);
       expect(page1.totalPages, 3);
       expect(page1.hasPreviousPage, isFalse);
+      expect(page1.hasNextPage, isTrue);
+
