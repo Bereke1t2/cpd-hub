@@ -38,3 +38,5 @@ void main() {
       expect(Pagination.hasMorePages(loadedCount: 20, totalCount: 20), isFalse);
     });
 
+    test('mergeUniqueById preserves order and skips duplicates', () {
+      final existing = [
