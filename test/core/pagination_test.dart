@@ -42,3 +42,4 @@ void main() {
       final existing = [
         {'id': 'a', 'v': 1},
         {'id': 'b', 'v': 2},
+      ];
