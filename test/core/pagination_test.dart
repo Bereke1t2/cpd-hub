@@ -40,3 +40,5 @@ void main() {
 
     test('mergeUniqueById preserves order and skips duplicates', () {
       final existing = [
+        {'id': 'a', 'v': 1},
+        {'id': 'b', 'v': 2},
