@@ -47,3 +47,4 @@ void main() {
         {'id': 'b', 'v': 99},
         {'id': 'c', 'v': 3},
       ];
+      final merged = Pagination.mergeUniqueById(
