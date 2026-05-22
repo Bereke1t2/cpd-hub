@@ -50,3 +50,4 @@ void main() {
       final merged = Pagination.mergeUniqueById(
         existing,
         incoming,
+        (item) => item['id'] as String,
