@@ -53,3 +53,5 @@ void main() {
         (item) => item['id'] as String,
       );
       expect(merged.map((e) => e['id']).toList(), ['a', 'b', 'c']);
+      expect(merged[1]['v'], 2);
+    });
