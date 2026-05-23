@@ -56,3 +56,4 @@ void main() {
       expect(merged[1]['v'], 2);
     });
   });
+}
