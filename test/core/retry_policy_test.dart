@@ -18,3 +18,5 @@ void main() {
       const policy = RetryPolicy(maxAttempts: 3);
       expect(policy.shouldRetry(attempt: 1, statusCode: 503), isTrue);
       expect(policy.shouldRetry(attempt: 2, isNetworkError: true), isTrue);
+      expect(policy.shouldRetry(attempt: 3, isNetworkError: true), isFalse);
+      expect(policy.shouldRetry(attempt: 1, statusCode: 404), isFalse);
