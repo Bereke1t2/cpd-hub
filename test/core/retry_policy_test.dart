@@ -13,3 +13,5 @@ void main() {
       expect(RetryPolicy.isRetryableStatusCode(404), isFalse);
       expect(RetryPolicy.isRetryableStatusCode(null), isFalse);
     });
+
+    test('shouldRetry respects maxAttempts and error kind', () {
