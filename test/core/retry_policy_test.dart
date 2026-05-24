@@ -15,3 +15,4 @@ void main() {
     });
 
     test('shouldRetry respects maxAttempts and error kind', () {
+      const policy = RetryPolicy(maxAttempts: 3);
