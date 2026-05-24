@@ -7,3 +7,4 @@ void main() {
       expect(RetryPolicy.isRetryableStatusCode(408), isTrue);
       expect(RetryPolicy.isRetryableStatusCode(429), isTrue);
       expect(RetryPolicy.isRetryableStatusCode(500), isTrue);
+      expect(RetryPolicy.isRetryableStatusCode(503), isTrue);
