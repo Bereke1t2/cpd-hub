@@ -5,3 +5,5 @@ void main() {
   group('RetryPolicy', () {
     test('isRetryableStatusCode flags transient HTTP statuses', () {
       expect(RetryPolicy.isRetryableStatusCode(408), isTrue);
+      expect(RetryPolicy.isRetryableStatusCode(429), isTrue);
+      expect(RetryPolicy.isRetryableStatusCode(500), isTrue);
