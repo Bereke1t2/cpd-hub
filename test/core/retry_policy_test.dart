@@ -16,3 +16,5 @@ void main() {
 
     test('shouldRetry respects maxAttempts and error kind', () {
       const policy = RetryPolicy(maxAttempts: 3);
+      expect(policy.shouldRetry(attempt: 1, statusCode: 503), isTrue);
+      expect(policy.shouldRetry(attempt: 2, isNetworkError: true), isTrue);
