@@ -4,3 +4,4 @@ import 'package:lab_portal/core/utils/retry_policy.dart';
 void main() {
   group('RetryPolicy', () {
     test('isRetryableStatusCode flags transient HTTP statuses', () {
+      expect(RetryPolicy.isRetryableStatusCode(408), isTrue);
