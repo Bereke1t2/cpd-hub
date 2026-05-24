@@ -10,3 +10,5 @@ void main() {
       expect(RetryPolicy.isRetryableStatusCode(503), isTrue);
       expect(RetryPolicy.isRetryableStatusCode(400), isFalse);
       expect(RetryPolicy.isRetryableStatusCode(401), isFalse);
+      expect(RetryPolicy.isRetryableStatusCode(404), isFalse);
+      expect(RetryPolicy.isRetryableStatusCode(null), isFalse);
