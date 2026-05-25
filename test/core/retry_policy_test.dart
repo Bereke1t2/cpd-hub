@@ -33,3 +33,4 @@ void main() {
       expect(policy.delayForAttempt(3), const Duration(milliseconds: 500));
     });
   });
+}
