@@ -28,3 +28,4 @@ void main() {
         maxDelay: Duration(milliseconds: 500),
         backoffFactor: 2.0,
       );
+      expect(policy.delayForAttempt(1), const Duration(milliseconds: 200));
