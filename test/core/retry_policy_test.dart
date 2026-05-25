@@ -21,3 +21,5 @@ void main() {
       expect(policy.shouldRetry(attempt: 3, isNetworkError: true), isFalse);
       expect(policy.shouldRetry(attempt: 1, statusCode: 404), isFalse);
     });
+
+    test('delayForAttempt applies capped exponential backoff', () {
