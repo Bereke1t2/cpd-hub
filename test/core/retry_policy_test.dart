@@ -23,3 +23,5 @@ void main() {
     });
 
     test('delayForAttempt applies capped exponential backoff', () {
+      const policy = RetryPolicy(
+        baseDelay: Duration(milliseconds: 200),
