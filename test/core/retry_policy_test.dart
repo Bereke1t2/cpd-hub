@@ -26,3 +26,5 @@ void main() {
       const policy = RetryPolicy(
         baseDelay: Duration(milliseconds: 200),
         maxDelay: Duration(milliseconds: 500),
+        backoffFactor: 2.0,
+      );
