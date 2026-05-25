@@ -29,3 +29,5 @@ void main() {
         backoffFactor: 2.0,
       );
       expect(policy.delayForAttempt(1), const Duration(milliseconds: 200));
+      expect(policy.delayForAttempt(2), const Duration(milliseconds: 400));
+      expect(policy.delayForAttempt(3), const Duration(milliseconds: 500));
