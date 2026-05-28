@@ -17,3 +17,5 @@ void main() {
 
       for (final url in urls) {
         expect(url.endsWith('/'), isFalse, reason: 'Unexpected trailing slash on $url');
+        expect(Uri.tryParse(url)?.hasAbsolutePath, isTrue);
+      }
