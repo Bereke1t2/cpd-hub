@@ -21,3 +21,4 @@ void main() {
       }
     });
 
+    test('parameterized endpoints interpolate IDs and usernames cleanly', () {
