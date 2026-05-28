@@ -22,3 +22,5 @@ void main() {
     });
 
     test('parameterized endpoints interpolate IDs and usernames cleanly', () {
+      expect(UrlConstants.problemLikeUrl('42'), endsWith('/problems/42/like'));
+      expect(UrlConstants.problemDislikeUrl('42'), endsWith('/problems/42/dislike'));
