@@ -14,3 +14,5 @@ void main() {
         UrlConstants.getActivityUrl,
         UrlConstants.getInfoUrl,
       ];
+
+      for (final url in urls) {
