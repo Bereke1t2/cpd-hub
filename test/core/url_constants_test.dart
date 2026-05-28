@@ -8,3 +8,4 @@ void main() {
         UrlConstants.loginUrl,
         UrlConstants.signupUrl,
         UrlConstants.getProblemsUrl,
+        UrlConstants.getDailyProblemUrl,
