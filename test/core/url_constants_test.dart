@@ -9,3 +9,5 @@ void main() {
         UrlConstants.signupUrl,
         UrlConstants.getProblemsUrl,
         UrlConstants.getDailyProblemUrl,
+        UrlConstants.getContestsUrl,
+        UrlConstants.getUsersUrl,
