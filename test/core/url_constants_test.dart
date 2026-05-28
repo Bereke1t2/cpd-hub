@@ -13,3 +13,4 @@ void main() {
         UrlConstants.getUsersUrl,
         UrlConstants.getActivityUrl,
         UrlConstants.getInfoUrl,
+      ];
