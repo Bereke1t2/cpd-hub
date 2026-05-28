@@ -5,3 +5,4 @@ void main() {
   group('UrlConstants', () {
     test('static endpoints have no trailing slashes', () {
       final urls = [
+        UrlConstants.loginUrl,
