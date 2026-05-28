@@ -6,3 +6,5 @@ void main() {
     test('static endpoints have no trailing slashes', () {
       final urls = [
         UrlConstants.loginUrl,
+        UrlConstants.signupUrl,
+        UrlConstants.getProblemsUrl,
