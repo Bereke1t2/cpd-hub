@@ -11,3 +11,5 @@ void main() {
         UrlConstants.getDailyProblemUrl,
         UrlConstants.getContestsUrl,
         UrlConstants.getUsersUrl,
+        UrlConstants.getActivityUrl,
+        UrlConstants.getInfoUrl,
