@@ -3,3 +3,5 @@ import 'package:lab_portal/core/url_constants.dart';
 
 void main() {
   group('UrlConstants', () {
+    test('static endpoints have no trailing slashes', () {
+      final urls = [
