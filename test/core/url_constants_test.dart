@@ -25,3 +25,5 @@ void main() {
       expect(UrlConstants.problemLikeUrl('42'), endsWith('/problems/42/like'));
       expect(UrlConstants.problemDislikeUrl('42'), endsWith('/problems/42/dislike'));
       expect(UrlConstants.problemSolveUrl('42'), endsWith('/problems/42/solve'));
+      expect(
+        UrlConstants.contestLeaderboardUrl('codeforces-1932'),
