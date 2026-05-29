@@ -30,3 +30,5 @@ void main() {
         endsWith('/contests/codeforces-1932/leaderboard'),
       );
       expect(
+        UrlConstants.userProfileUrl('bereket'),
+        endsWith('/users/profile/bereket'),
