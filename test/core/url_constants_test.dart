@@ -29,3 +29,4 @@ void main() {
         UrlConstants.contestLeaderboardUrl('codeforces-1932'),
         endsWith('/contests/codeforces-1932/leaderboard'),
       );
+      expect(
