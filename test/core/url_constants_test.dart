@@ -27,3 +27,5 @@ void main() {
       expect(UrlConstants.problemSolveUrl('42'), endsWith('/problems/42/solve'));
       expect(
         UrlConstants.contestLeaderboardUrl('codeforces-1932'),
+        endsWith('/contests/codeforces-1932/leaderboard'),
+      );
