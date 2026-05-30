@@ -43,3 +43,5 @@ void main() {
       );
       expect(
         UrlConstants.userAttendanceUrl('bereket'),
+        endsWith('/users/profile/bereket/attendance'),
+      );
