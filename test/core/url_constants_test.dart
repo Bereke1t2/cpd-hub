@@ -45,3 +45,4 @@ void main() {
         UrlConstants.userAttendanceUrl('bereket'),
         endsWith('/users/profile/bereket/attendance'),
       );
+      expect(
