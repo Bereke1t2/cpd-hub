@@ -35,3 +35,5 @@ void main() {
       );
       expect(
         UrlConstants.userHeatmapUrl('bereket'),
+        endsWith('/users/profile/bereket/analytics/heatmap'),
+      );
