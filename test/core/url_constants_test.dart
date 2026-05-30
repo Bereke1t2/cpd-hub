@@ -38,3 +38,5 @@ void main() {
         endsWith('/users/profile/bereket/analytics/heatmap'),
       );
       expect(
+        UrlConstants.userRatingHistoryUrl('bereket'),
+        endsWith('/users/profile/bereket/analytics/rating-history'),
