@@ -42,3 +42,4 @@ void main() {
         endsWith('/users/profile/bereket/analytics/rating-history'),
       );
       expect(
+        UrlConstants.userAttendanceUrl('bereket'),
