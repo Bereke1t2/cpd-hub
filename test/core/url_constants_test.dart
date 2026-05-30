@@ -50,3 +50,4 @@ void main() {
         endsWith('/users/profile/bereket/submissions'),
       );
     });
+  });
