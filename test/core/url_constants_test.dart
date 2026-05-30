@@ -48,3 +48,5 @@ void main() {
       expect(
         UrlConstants.userSubmissionsUrl('bereket'),
         endsWith('/users/profile/bereket/submissions'),
+      );
+    });
