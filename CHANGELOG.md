@@ -13,3 +13,5 @@ Notable additions for the CPD Hub Flutter core utilities branch.
 - `lib/core/utils/pagination.dart`: immutable `PageSlice<T>`, page clamping, slicing, `hasMorePages`, and duplicate-safe ID merging.
 - `lib/core/utils/retry_policy.dart`: transient HTTP status classification and capped exponential backoff delays.
 - `lib/core/utils/utils.dart`: barrel export for all core utility helpers.
+- Unit test suites under `test/core/` covering all new utility modules and `UrlConstants`.
+
