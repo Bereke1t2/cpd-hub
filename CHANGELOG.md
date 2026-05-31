@@ -8,3 +8,5 @@ Notable additions for the CPD Hub Flutter core utilities branch.
 - `lib/core/utils/date_formatters.dart`: UTC day normalization, ISO day key parsing/formatting, short dates, relative timestamps, compact durations, and contest countdown formatting.
 - `lib/core/utils/validators.dart`: email, username, HTTP/HTTPS URL, contest ID, required field, and password strength validators.
 - `lib/core/utils/rating_utils.dart`: competitive programming rating tiers, signed delta formatting, tier progress, rating summaries, and sparkline normalization.
+- `lib/core/utils/streak_calculator.dart`: current/longest streak calculation, consistency rate, heatmap bucketing (`0..4`), and trailing weekly totals.
+- `lib/core/utils/string_utils.dart`: initials extraction, safe truncation, slugify, pluralization, compact count formatting, and search query normalization.
