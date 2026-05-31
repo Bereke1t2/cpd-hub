@@ -10,3 +10,5 @@ Notable additions for the CPD Hub Flutter core utilities branch.
 - `lib/core/utils/rating_utils.dart`: competitive programming rating tiers, signed delta formatting, tier progress, rating summaries, and sparkline normalization.
 - `lib/core/utils/streak_calculator.dart`: current/longest streak calculation, consistency rate, heatmap bucketing (`0..4`), and trailing weekly totals.
 - `lib/core/utils/string_utils.dart`: initials extraction, safe truncation, slugify, pluralization, compact count formatting, and search query normalization.
+- `lib/core/utils/pagination.dart`: immutable `PageSlice<T>`, page clamping, slicing, `hasMorePages`, and duplicate-safe ID merging.
+- `lib/core/utils/retry_policy.dart`: transient HTTP status classification and capped exponential backoff delays.
