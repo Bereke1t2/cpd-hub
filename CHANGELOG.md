@@ -12,3 +12,4 @@ Notable additions for the CPD Hub Flutter core utilities branch.
 - `lib/core/utils/string_utils.dart`: initials extraction, safe truncation, slugify, pluralization, compact count formatting, and search query normalization.
 - `lib/core/utils/pagination.dart`: immutable `PageSlice<T>`, page clamping, slicing, `hasMorePages`, and duplicate-safe ID merging.
 - `lib/core/utils/retry_policy.dart`: transient HTTP status classification and capped exponential backoff delays.
+- `lib/core/utils/utils.dart`: barrel export for all core utility helpers.
