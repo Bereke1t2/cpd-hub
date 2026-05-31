@@ -15,3 +15,5 @@ Notable additions for the CPD Hub Flutter core utilities branch.
 - `lib/core/utils/utils.dart`: barrel export for all core utility helpers.
 - Unit test suites under `test/core/` covering all new utility modules and `UrlConstants`.
 
+### Changed
+- Formatted `_useLocalhost` constant declaration in `lib/core/config/app_config.dart`.
