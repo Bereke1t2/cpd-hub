@@ -8,8 +8,6 @@ import 'package:lab_portal/future/main/presentation/bloc/contest_leaderboard/con
 import 'package:lab_portal/core/di/injection.dart';
 import 'package:lab_portal/core/widgets/async_view.dart';
 import 'package:lab_portal/future/main/domain/entity/leaderboard_entry_entity.dart';
-import 'package:lab_portal/future/main/presentation/page/user_details_page.dart';
-import 'package:lab_portal/future/main/domain/entity/user_entity.dart';
 
 import 'base_page.dart';
 

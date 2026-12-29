@@ -64,10 +64,13 @@ void main() {
 
       final route = AppRouter.onGenerateRoute(
         const RouteSettings(name: RouteNames.settings),
-      ) as MaterialPageRoute;
+      );
 
       await tester.pumpWidget(
-        MaterialApp(home: Builder(builder: route.builder)),
+        MaterialApp(
+          onGenerateRoute: AppRouter.onGenerateRoute,
+          onGenerateInitialRoutes: (_) => [route],
+        ),
       );
       await tester.pumpAndSettle();
 
