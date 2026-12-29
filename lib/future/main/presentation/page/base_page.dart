@@ -287,13 +287,19 @@ class _NavItem extends StatelessWidget {
           if (selected)
             Padding(
               padding: const EdgeInsets.only(top: 2),
-              child: Text(
-                def.label,
-                style: TextStyle(
-                  color: color,
-                  fontSize: 9,
-                  fontWeight: FontWeight.w700,
-                  letterSpacing: 0.3,
+              // The bar has a fixed height, so shrink a long label (large
+              // system text) to one line instead of letting it wrap.
+              child: FittedBox(
+                fit: BoxFit.scaleDown,
+                child: Text(
+                  def.label,
+                  maxLines: 1,
+                  style: TextStyle(
+                    color: color,
+                    fontSize: 9,
+                    fontWeight: FontWeight.w700,
+                    letterSpacing: 0.3,
+                  ),
                 ),
               ),
             ),
