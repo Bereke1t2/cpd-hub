@@ -9,7 +9,7 @@
 class AppConfig {
   AppConfig._();
 
-  /// Base URL of the Django REST backend. Defaults to a safe local value.
+  /// Base URL of the Go REST backend. Defaults to a safe local value.
   static const String apiBaseUrl = String.fromEnvironment(
     'API_BASE_URL',
     defaultValue: 'http://localhost:8000/api',
