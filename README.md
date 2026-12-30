@@ -1,13 +1,15 @@
-# 🧭 CPD Hub — Competitive Programming Management Ecosystem
+# CPD Hub
 
 [![Flutter Version](https://img.shields.io/badge/Flutter-3.x-02569B?logo=flutter&logoColor=white)](https://flutter.dev)
 [![Backend Framework](https://img.shields.io/badge/Backend-Go_%2F_Gin-00ADD8?logo=go&logoColor=white)](https://gin-gonic.com)
 [![Database](https://img.shields.io/badge/Database-PostgreSQL_16-4169E1?logo=postgresql&logoColor=white)](https://www.postgresql.org)
 [![Architecture](https://img.shields.io/badge/Architecture-Clean_%2F_Hexagonal-ff69b4)](#-architecture--design-patterns)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![Status](https://img.shields.io/badge/Status-Active_Development-brightgreen)](#)
+[![CI](https://github.com/Bereke1t2/cpd-hub/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Bereke1t2/cpd-hub/actions/workflows/ci.yml)
 
-> **CPD Hub** is an enterprise-grade, full-stack Competitive Programming management platform engineered for the **Computer Science & Engineering Club (CSEC) Competitive Programming Division (CPD)**. It empowers **30+ core division members** and **100+ active community developers** to streamline daily problem-solving consistency, track rating progressions, monitor live contest leaderboards, and master structured algorithmic learning tracks.
+> **CPD Hub** is a competitive programming app built for the **Computer Science & Engineering Club (CSEC) Competitive Programming Division (CPD)**. It helps **30+ core division members** and **100+ active community developers** track daily problem solving, ratings, contests and learning topics.
+
+This repo is the Flutter app. The Go API is in [cpd-hub-backend](https://github.com/Bereke1t2/cpd-hub-backend).
 
 ---
 
@@ -94,7 +96,7 @@ flowchart TB
 |----------------------|---------------------|
 | **Flutter 3.x / Dart 3.x** | Cross-platform UI engine targeting Android, iOS, Web, and Desktop with native performance. |
 | **`flutter_bloc` (v9.x)** | Predictable, event-driven state management separating UI rendering from business logic. |
-| **`get_it`** | High-performance Service Locator for compile-time dependency injection. |
+| **`get_it`** | Service locator for dependency injection. |
 | **`dio` (v5.x)** | Network client configured with Auth interceptors, error mapping, dynamic base URL resolution, and optional HTTP logging. |
 | **`flutter_secure_storage`** | Keychain (iOS) and Keystore (Android) encrypted token persistence. |
 | **`dartz`** | Functional programming primitives (`Either<Left, Right>`) for explicit, type-safe error handling. |
@@ -120,11 +122,11 @@ lib/
 
 ---
 
-## ⚡ Backend Microservices & Infrastructure
+## ⚡ Backend
 
 | Layer / Dependency | Technology & Function |
 |--------------------|-----------------------|
-| **Language / Engine** | **Go 1.22+** delivering high-concurrency, low-latency execution with garbage collection optimized for microservices. |
+| **Language / Engine** | **Go 1.24+** |
 | **HTTP Web Framework** | **Gin Framework** with custom panic recovery, structured JSON logger, security headers, rate limiting, and CORS middleware. |
 | **Database & Pooling** | **PostgreSQL 16 (Neon Serverless)** accessed via `pgxpool` connection pool for efficient query execution. |
 | **Security & Auth** | **JWT (HMAC-SHA256)** authentication with access tokens (24h) and refresh tokens (30d) plus Bcrypt password hashing. |
@@ -156,7 +158,7 @@ Before setting up the environment, verify that your machine satisfies the softwa
 |-------------|-----------------|--------------------------------------|
 | **Flutter SDK** | `3.19.0+` | `flutter --version` |
 | **Dart SDK** | `3.3.0+` | `dart --version` |
-| **Go Compiler** | `1.22.0+` | `go version` |
+| **Go Compiler** | `1.24.0+` | `go version` |
 | **PostgreSQL** | `16.0+` (or Docker) | `psql --version` or `docker compose version` |
 | **Android SDK / ADB** | API Level 34 | `adb version` |
 | **Git** | `2.40+` | `git --version` |

@@ -53,7 +53,7 @@ abstract class AuthRemoteDataSource {
   Future<void> logout();
 }
 ```
-Implement with Dio against the Django endpoints (`/login`, `/register`, `/user/info`, `/token/refresh`).
+Implement with Dio against the Go API endpoints (`/login`, `/register`, `/user/info`, `/token/refresh`).
 
 ## 3.4 Repository + usecases
 `AuthRepository` returns `Either<T, Failure>` (Left = success). On successful `login`/`register`, persist

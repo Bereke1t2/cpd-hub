@@ -11,7 +11,7 @@ environment config, typed exceptions, and an auth-token interceptor (token wired
 ## Checklist
 - [ ] 2.1 Add `dio` (and `flutter_secure_storage` for Phase 3 token read).
 - [ ] 2.2 Env config via `--dart-define` (`core/config/app_config.dart`).
-- [ ] 2.3 Real `UrlConstants` (point at the Django REST base).
+- [ ] 2.3 Real `UrlConstants` (point at the Go API base).
 - [ ] 2.4 Typed exceptions (`core/error/exceptions.dart`).
 - [ ] 2.5 Dio client + interceptors (`core/network/dio_client.dart`).
 - [ ] 2.6 Implement `RemoteDataSourceImpl` read endpoints.
