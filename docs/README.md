@@ -1,6 +1,6 @@
 # CPD_HUB — Execution Plan & Engineering Playbook
 
-> Competitive Programming Division management app. Flutter (this repo) + Django REST backend.
+> Competitive Programming Division management app. Flutter (this repo) + Go (Gin) REST backend.
 > Package name: `lab_portal`. Architecture: Clean Architecture (data / domain / presentation) with `flutter_bloc` + `dartz`.
 
 This folder is the **single source of truth** for evolving CPD_HUB from a mock-data prototype into a
@@ -127,6 +127,6 @@ flutter run -d chrome    # quick smoke test (web target exists)
 ## 6. Risk notes
 - **`Either` orientation is inverted** vs. dartz convention (success on `Left`). Keep it consistent or
   refactor deliberately in one PR — do not mix. See Phase 1.
-- **Backend contract** (Django REST) must be pinned before Phase 2 endpoints — confirm JSON field names
+- **Backend contract** (Go REST API) must be pinned before Phase 2 endpoints — confirm JSON field names
   against the `fromJson` parsers (the models already tolerate some variation).
 - **Secrets**: never commit real base URLs / keys. Use `--dart-define` (Phase 2 env template).
